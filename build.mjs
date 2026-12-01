@@ -27,6 +27,10 @@ const LANGS = {
 };
 
 const icons = read("src/partials/icons.html");
+const VER = Date.now().toString(36); // cache-busting for CSS/JS after each build
+// Bundle + minify CSS (one request instead of two)
+const minCss = (css) => css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s+/g, " ").replace(/\s*([{};,>])\s*/g, "$1").replace(/;}/g, "}").trim();
+writeFileSync(join(root, "assets/css/site.min.css"), minCss(read("assets/css/styles.css") + "\n" + read("assets/css/app.css")));
 
 // Organisation-wide structured data (every page)
 const org = {
@@ -105,7 +109,7 @@ function page(lang, file, hasTwin) {
   meta.lang = lang;
   meta.file = file;
   meta.twin = hasTwin;
-  const body = src.slice(m[0].length);
+  const body = src.slice(m[0].length).replace(/(poster="[^"]*?-poster)\.jpg"/g, '$1.webp"');
   const url = SITE + meta.path;
   const graph = [org, website(lang), crumbs(meta, L, lang), ...(meta.schema || [])];
   const jsonld = JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c");
@@ -130,6 +134,11 @@ function page(lang, file, hasTwin) {
 ${hreflang}
 <meta name="robots" content="${meta.noindex ? "noindex, follow" : "index, follow, max-image-preview:large"}">
 <meta name="theme-color" content="#14215e">
+<meta name="author" content="Adil Dennaoui">
+<meta name="geo.region" content="IE">
+<meta name="twitter:title" content="${meta.ogTitle || meta.title}">
+<meta name="twitter:description" content="${meta.description}">
+<meta name="twitter:image" content="${SITE}/assets/img/og-image.jpg">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WordLink">
 <meta property="og:locale" content="${L.ogLocale}">
@@ -147,22 +156,21 @@ ${hreflang}
 <link rel="manifest" href="${p}site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?${L.fonts}&display=swap">
-<link rel="stylesheet" href="${p}assets/css/styles.css">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?${L.fonts}&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?${L.fonts}&display=swap"></noscript>
+<link rel="stylesheet" href="${p}assets/css/site.min.css?v=${VER}">
 <script>document.documentElement.dataset.page=${JSON.stringify(file)};${lang === "en" && hasTwin ? `try{if(!localStorage.getItem("wl-lang")&&/^ar\\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||"")){localStorage.setItem("wl-lang","ar");location.replace(${JSON.stringify(alt)}+location.hash)}}catch(e){}` : ""}try{if(sessionStorage.getItem("wl-nav")){sessionStorage.removeItem("wl-nav");document.documentElement.classList.add("is-arriving");setTimeout(function(){document.documentElement.classList.remove("is-arriving")},1200)}}catch(e){}</script>
 <script type="application/ld+json">${jsonld}</script>
 </head>
-<body>
+<body class="app">
 <a class="skip-link" href="#main">${L.skip}</a>
-<div class="scroll-progress" aria-hidden="true"></div>
 ${icons}
 ${fill(read(L.header), meta.nav, alt)}
-<main id="main">
+<main id="main" class="app-main">
 ${body.trim()}
-</main>
-${fill(read(L.footer), meta.nav, alt)}
-<script src="${p}assets/js/main.js" defer></script>
-<script src="${p}assets/js/experience.js" defer></script>
+${fill(read(L.footer), meta.nav, alt).replace("<!--/main-->", "</main>")}
+<script src="${p}assets/js/main.js?v=${VER}" defer></script>
+<script src="${p}assets/js/experience.js?v=${VER}" defer></script>
 </body>
 </html>
 `;
@@ -190,18 +198,28 @@ for (const [lang, files] of [["en", enFiles], ["ar", arFiles]]) {
 
 // sitemap.xml with hreflang alternates
 const today = new Date().toISOString().slice(0, 10);
+const esc = (t) => String(t || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const isoSecs = (d) => { const m = /PT(?:(\d+)M)?(?:(\d+)S)?/.exec(d || ""); return m ? (+(m[1] || 0)) * 60 + (+(m[2] || 0)) : 0; };
+const videos = (m) =>
+  (m.schema || [])
+    .filter((x) => x["@type"] === "VideoObject")
+    .map(
+      (v) =>
+        `\n    <video:video>\n      <video:thumbnail_loc>${esc(v.thumbnailUrl)}</video:thumbnail_loc>\n      <video:title>${esc(v.name)}</video:title>\n      <video:description>${esc(v.description)}</video:description>\n      <video:content_loc>${esc(v.contentUrl)}</video:content_loc>\n      <video:duration>${isoSecs(v.duration)}</video:duration>\n      <video:publication_date>${v.uploadDate}</video:publication_date>\n      <video:family_friendly>yes</video:family_friendly>\n    </video:video>`
+    )
+    .join("");
 const alternates = (m) =>
   m.twin
     ? `\n    <xhtml:link rel="alternate" hreflang="en" href="${SITE}${enPath(m.file)}"/>\n    <xhtml:link rel="alternate" hreflang="ar" href="${SITE}${arPath(m.file)}"/>\n    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${enPath(m.file)}"/>`
     : "";
 const sm = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 ${built
   .filter((m) => !m.noindex)
   .sort((a, b) => (a.lang === b.lang ? (a.order || 9) - (b.order || 9) : a.lang === "en" ? -1 : 1))
   .map(
     (m) =>
-      `  <url>\n    <loc>${SITE}${m.path}</loc>${alternates(m)}\n    <lastmod>${today}</lastmod>\n    <priority>${m.path === "/" ? "1.0" : "0.8"}</priority>\n  </url>`
+      `  <url>\n    <loc>${SITE}${m.path}</loc>${alternates(m)}${videos(m)}\n    <lastmod>${today}</lastmod>\n    <priority>${m.path === "/" ? "1.0" : "0.8"}</priority>\n  </url>`
   )
   .join("\n")}
 </urlset>

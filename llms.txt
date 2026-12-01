@@ -19,6 +19,10 @@ Key facts:
 ## Arabic version (النسخة العربية)
 - [الرئيسية](https://www.wordlinks.ie/ar/): the full site is also available in Arabic under /ar/
 
+## Videos
+- 1-minute intro: https://www.wordlinks.ie/assets/video/wordlink-explainer.mp4
+- One explainer per service (about 35 s each), with transcripts on https://www.wordlinks.ie/services.html
+
 ## Services
 - [Translation](https://www.wordlinks.ie/services.html#translation): human English–Arabic translation of letters, certificates, reports, forms, tenancy and personal documents; proof-read against the source; confidential.
 - [Interpreting](https://www.wordlinks.ie/services.html#interpreting): face-to-face, phone and video interpreting for appointments, meetings, interviews, case work and community settings.

@@ -1,187 +1,171 @@
 <!--meta
 {
-  "title": "Services | Translation, Interpreting, Localisation & Advisory — WordLink",
-  "description": "English–Arabic translation, face-to-face, phone and video interpreting, Arabic localisation and intercultural advisory for organisations across Ireland.",
+  "title": "English–Arabic Translation, Interpreting & Localisation Services | WordLink",
+  "description": "Arabic document translation, face-to-face, phone & video interpreting, Arabic website localisation and intercultural advisory — each explained in a short video.",
   "path": "/services.html",
   "nav": "services",
   "crumb": "Services",
   "order": 2,
   "schema": [
-    {"@type": "Service", "@id": "https://www.wordlinks.ie/services.html#translation", "name": "Translation", "serviceType": "English–Arabic document translation", "description": "Accurate written translation between English and Arabic of documents, letters, reports, forms, certificates and web content.", "provider": {"@id": "https://www.wordlinks.ie/#business"}, "areaServed": "IE", "availableLanguage": ["English", "Arabic"]},
-    {"@type": "Service", "@id": "https://www.wordlinks.ie/services.html#interpreting", "name": "Interpreting", "serviceType": "English–Arabic interpreting (face-to-face, phone and video)", "description": "Consecutive interpreting between English and Arabic for appointments, meetings, interviews and community settings, in person, by phone or by video.", "provider": {"@id": "https://www.wordlinks.ie/#business"}, "areaServed": "IE", "availableLanguage": ["English", "Arabic"]},
-    {"@type": "Service", "@id": "https://www.wordlinks.ie/services.html#localisation", "name": "Localisation", "serviceType": "Arabic localisation", "description": "Adapting websites, apps, leaflets and campaigns for Arabic-speaking audiences, including right-to-left layout review and cultural adaptation.", "provider": {"@id": "https://www.wordlinks.ie/#business"}, "areaServed": "IE", "availableLanguage": ["English", "Arabic"]},
-    {"@type": "Service", "@id": "https://www.wordlinks.ie/services.html#intercultural-advisory", "name": "Intercultural Advisory", "serviceType": "Intercultural communication advisory", "description": "Practical guidance and briefings that help organisations communicate with and serve Arabic-speaking clients and communities.", "provider": {"@id": "https://www.wordlinks.ie/#business"}, "areaServed": "IE", "availableLanguage": ["English", "Arabic"]}
+    {"@type": "Service", "@id": "https://www.wordlinks.ie/services.html#translation", "name": "English–Arabic Translation", "serviceType": "Document translation", "description": "Human English⇄Arabic translation of letters, certificates, reports, forms, tenancy and personal documents, proof-read against the source and handled confidentially.", "provider": {"@id": "https://www.wordlinks.ie/#business"}, "areaServed": ["IE", "Worldwide"], "availableLanguage": ["English", "Arabic"], "subjectOf": {"@id": "https://www.wordlinks.ie/services.html#video-translation"}},
+    {"@type": "Service", "@id": "https://www.wordlinks.ie/services.html#interpreting", "name": "English–Arabic Interpreting", "serviceType": "Face-to-face, telephone and video interpreting", "description": "Impartial English⇄Arabic interpreting for appointments, meetings, interviews, case work and community settings — in person across Ireland or by phone and video anywhere.", "provider": {"@id": "https://www.wordlinks.ie/#business"}, "areaServed": ["IE", "Worldwide"], "availableLanguage": ["English", "Arabic"], "subjectOf": {"@id": "https://www.wordlinks.ie/services.html#video-interpreting"}},
+    {"@type": "Service", "@id": "https://www.wordlinks.ie/services.html#localisation", "name": "Arabic Localisation", "serviceType": "Website, app and marketing localisation", "description": "Adapting websites, apps, leaflets and campaigns for Arabic-speaking audiences, including right-to-left layout review, cultural adaptation and local conventions.", "provider": {"@id": "https://www.wordlinks.ie/#business"}, "areaServed": ["IE", "Worldwide"], "availableLanguage": ["English", "Arabic"], "subjectOf": {"@id": "https://www.wordlinks.ie/services.html#video-localisation"}},
+    {"@type": "Service", "@id": "https://www.wordlinks.ie/services.html#intercultural-advisory", "name": "Intercultural Advisory", "serviceType": "Intercultural communication training and advice", "description": "Practical briefings and communication reviews that help organisations communicate with and serve Arabic-speaking clients and communities.", "provider": {"@id": "https://www.wordlinks.ie/#business"}, "areaServed": ["IE", "Worldwide"], "availableLanguage": ["English", "Arabic"], "subjectOf": {"@id": "https://www.wordlinks.ie/services.html#video-intercultural-advisory"}},
+    {"@type": "VideoObject", "@id": "https://www.wordlinks.ie/services.html#video-translation", "name": "Translation, explained — WordLink", "description": "How WordLink's English–Arabic document translation works.", "thumbnailUrl": "https://www.wordlinks.ie/assets/video/svc-translation-poster.jpg", "contentUrl": "https://www.wordlinks.ie/assets/video/svc-translation.mp4", "uploadDate": "2026-12-01", "duration": "PT36S", "inLanguage": "en", "transcript": "A letter, a certificate, a report. In English and Arabic, every word counts. Translation covers letters, forms, tenancy and personal documents, translated by a professional linguist, then proof-read against the source. Terminology stays consistent. Formatting is preserved. And your files stay confidential. Send your document, get a fixed quote, and receive an accurate translation by email. Get a free quote at wordlinks.ie."},
+    {"@type": "VideoObject", "@id": "https://www.wordlinks.ie/services.html#video-interpreting", "name": "Interpreting, explained — WordLink", "description": "How WordLink's English–Arabic face-to-face, phone and video interpreting works.", "thumbnailUrl": "https://www.wordlinks.ie/assets/video/svc-interpreting-poster.jpg", "contentUrl": "https://www.wordlinks.ie/assets/video/svc-interpreting.mp4", "uploadDate": "2026-12-01", "duration": "PT36S", "inLanguage": "en", "transcript": "Two people, two languages, one conversation that matters. Interpreting is spoken English and Arabic, face to face across Ireland, or by phone and video, anywhere. Appointments, meetings, interviews, case work and community settings. The interpreter stays impartial. Everything said is interpreted. Nothing added, nothing left out. Tip: share the context and key terms beforehand. Get a free quote at wordlinks.ie."},
+    {"@type": "VideoObject", "@id": "https://www.wordlinks.ie/services.html#video-localisation", "name": "Localisation, explained — WordLink", "description": "How WordLink adapts websites, apps and campaigns for Arabic-speaking audiences.", "thumbnailUrl": "https://www.wordlinks.ie/assets/video/svc-localisation-poster.jpg", "contentUrl": "https://www.wordlinks.ie/assets/video/svc-localisation.mp4", "uploadDate": "2026-12-01", "duration": "PT36S", "inLanguage": "en", "transcript": "Your website works in English. But for Arabic-speaking readers, translation alone is not enough. Localisation adapts websites, apps, leaflets and campaigns for Arabic-speaking audiences. Arabic reads right to left, so the whole layout is reviewed and mirrored. Wording is natural and culturally fitting. Dates, numbers and names follow local conventions. Then comes a final check, in context. Get a free quote at wordlinks.ie."},
+    {"@type": "VideoObject", "@id": "https://www.wordlinks.ie/services.html#video-intercultural-advisory", "name": "Intercultural advisory, explained — WordLink", "description": "How WordLink helps teams communicate with and serve Arabic-speaking communities.", "thumbnailUrl": "https://www.wordlinks.ie/assets/video/svc-intercultural-advisory-poster.jpg", "contentUrl": "https://www.wordlinks.ie/assets/video/svc-intercultural-advisory.mp4", "uploadDate": "2026-12-01", "duration": "PT34S", "inLanguage": "en", "transcript": "Language is only half of communication. The other half is context. Intercultural advisory helps your team work well with Arabic-speaking clients. Practical briefings for front-line staff. A review of letters, services and processes for cultural fit. And help where misunderstandings have built up. It is grounded in real housing, migration and community work in Ireland. Get a free quote at wordlinks.ie."}
   ]
 }
 -->
-<section class="page-hero">
-  <svg class="page-hero__arc" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 Q720 -40 1440 120 Z" fill="#faf8f3"/><path class="draw-arc" pathLength="1" d="M0 118 Q720 -42 1440 118" fill="none" stroke="#b8873f" stroke-width="2"/></svg>
-  <span class="page-hero__ar" aria-hidden="true">خدمات</span>
-  <div class="container">
-    <ol class="breadcrumb" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Services</li></ol>
-    <span class="eyebrow">Our services</span>
-    <h1 class="h-1">Every way your message needs to <span class="serif-accent">travel</span></h1>
-    <p class="lead">Written, spoken, on screen or in the room — WordLink covers the full journey between English and Arabic, with one experienced specialist looking after you.</p>
-    <div class="btn-row" style="margin-top:30px">
-      <a class="btn btn--gold" href="quote.html">Get a Free Quote <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      <a class="btn btn--ghost-light" href="tel:+353892337122"><svg aria-hidden="true"><use href="#i-phone"/></svg>089 233 7122</a>
-    </div>
-  </div>
-</section>
-
-<nav class="svc-nav" aria-label="Services on this page">
-  <div class="container">
-    <a href="#translation"><svg width="18" height="18" aria-hidden="true"><use href="#i-translation"/></svg>Translation</a>
-    <a href="#interpreting"><svg width="18" height="18" aria-hidden="true"><use href="#i-interpreting"/></svg>Interpreting</a>
-    <a href="#localisation"><svg width="18" height="18" aria-hidden="true"><use href="#i-localisation"/></svg>Localisation</a>
-    <a href="#intercultural-advisory"><svg width="18" height="18" aria-hidden="true"><use href="#i-intercultural"/></svg>Intercultural Advisory</a>
-  </div>
-</nav>
-
-<div class="container">
-  <!-- Translation -->
-  <article class="svc" id="translation">
-    <div class="svc__visual reveal">
-      <span class="orb" style="background:#b8873f;left:-10%;bottom:-10%"></span>
+<section class="screen screen--services">
+  <div class="screen__inner">
+    <div class="svc-head">
       <div>
-        <div class="svc__icon-lg"><svg aria-hidden="true"><use href="#i-translation"/></svg></div>
-        <div class="big-ar" lang="ar" dir="rtl">ترجمة</div>
-        <div class="big-en">Translation</div>
+        <span class="eyebrow reveal">Our services · watch each one explained</span>
+        <h1 class="h-1 reveal" data-delay="1">English–Arabic services, <span class="serif-accent">explained</span></h1>
       </div>
-      <svg class="arc" viewBox="0 0 300 30" aria-hidden="true"><path d="M2 28 Q150 -12 298 28" fill="none" stroke="#b8873f" stroke-width="2"/></svg>
+      <p class="lead reveal" data-delay="2">Written, spoken, on screen or between cultures — one experienced specialist looks after you, in Ireland and worldwide.</p>
     </div>
-    <div>
-      <span class="eyebrow reveal">01 · Written</span>
-      <h2 class="h-1 reveal" data-delay="1">Translation</h2>
-      <p class="ar-name reveal" data-delay="1" lang="ar" dir="rtl">الترجمة التحريرية</p>
-      <p class="lead reveal" data-delay="2">Precise English ⇄ Arabic translation that keeps the meaning, tone and terminology of the original — so your reader understands exactly what you intended.</p>
-      <ul class="check-list reveal" data-delay="3">
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Human translation, checked twice</strong> — translated, then proof-read against the source.</span></li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Consistent terminology</strong> for legal, medical, housing and public-sector language.</span></li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Formatting preserved</strong> so the translation looks like the original.</span></li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Confidential handling</strong> of every file, start to finish.</span></li>
-      </ul>
-      <div class="svc__examples reveal" data-delay="3" aria-label="Typical documents">
-        <span>Letters &amp; notices</span><span>Certificates</span><span>Reports</span><span>Forms</span><span>Tenancy documents</span><span>Policies &amp; leaflets</span><span>Personal documents</span>
-      </div>
-      <a class="btn btn--gold reveal" href="quote.html?service=translation">Quote for translation <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-  </article>
 
-  <!-- Interpreting -->
-  <article class="svc svc--flip" id="interpreting">
-    <div class="svc__visual reveal">
-      <span class="orb" style="background:#3fa59b;right:-10%;top:-10%"></span>
-      <div>
-        <div class="svc__icon-lg"><svg aria-hidden="true"><use href="#i-interpreting"/></svg></div>
-        <div class="big-ar" lang="ar" dir="rtl">ترجمة فورية</div>
-        <div class="big-en">Interpreting</div>
+    <div class="svc-app" data-svc-tabs>
+      <div class="svc-tabs" role="tablist" aria-label="Services" aria-orientation="horizontal">
+        <button class="svc-tab" role="tab" id="tab-translation" aria-controls="translation" aria-selected="true" type="button">
+          <span class="svc-tab__icon" aria-hidden="true"><svg><use href="#i-translation"/></svg></span>
+          <span class="svc-tab__name">Translation</span><span class="svc-tab__ar" lang="ar">الترجمة التحريرية</span>
+        </button>
+        <button class="svc-tab" role="tab" id="tab-interpreting" aria-controls="interpreting" aria-selected="false" tabindex="-1" type="button">
+          <span class="svc-tab__icon" aria-hidden="true"><svg><use href="#i-interpreting"/></svg></span>
+          <span class="svc-tab__name">Interpreting</span><span class="svc-tab__ar" lang="ar">الترجمة الفورية</span>
+        </button>
+        <button class="svc-tab" role="tab" id="tab-localisation" aria-controls="localisation" aria-selected="false" tabindex="-1" type="button">
+          <span class="svc-tab__icon" aria-hidden="true"><svg><use href="#i-localisation"/></svg></span>
+          <span class="svc-tab__name">Localisation</span><span class="svc-tab__ar" lang="ar">التوطين</span>
+        </button>
+        <button class="svc-tab" role="tab" id="tab-intercultural-advisory" aria-controls="intercultural-advisory" aria-selected="false" tabindex="-1" type="button">
+          <span class="svc-tab__icon" aria-hidden="true"><svg><use href="#i-intercultural"/></svg></span>
+          <span class="svc-tab__name">Intercultural Advisory</span><span class="svc-tab__ar" lang="ar">الاستشارات بين الثقافات</span>
+        </button>
       </div>
-      <svg class="arc" viewBox="0 0 300 30" aria-hidden="true"><path d="M2 28 Q150 -12 298 28" fill="none" stroke="#3fa59b" stroke-width="2"/></svg>
-    </div>
-    <div>
-      <span class="eyebrow reveal">02 · Spoken</span>
-      <h2 class="h-1 reveal" data-delay="1">Interpreting</h2>
-      <p class="ar-name reveal" data-delay="1" lang="ar" dir="rtl">الترجمة الفورية</p>
-      <p class="lead reveal" data-delay="2">A calm, professional voice in the room — or on the line — so both sides can speak naturally and be fully understood.</p>
-      <ul class="check-list reveal" data-delay="3">
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Face-to-face, phone or video</strong> — whatever suits the situation.</span></li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Impartial and accurate</strong>: everything said is interpreted, nothing added or left out.</span></li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Experienced in sensitive settings</strong> — migration, housing, health and family matters.</span></li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Prepared in advance</strong>: share the context and key terms beforehand.</span></li>
-      </ul>
-      <div class="svc__examples reveal" data-delay="3" aria-label="Typical settings">
-        <span>Appointments</span><span>Meetings</span><span>Interviews</span><span>Case work</span><span>Community events</span><span>Phone &amp; video calls</span>
-      </div>
-      <a class="btn btn--gold reveal" href="quote.html?service=interpreting">Book an interpreter <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-  </article>
 
-  <!-- Localisation -->
-  <article class="svc" id="localisation">
-    <div class="svc__visual reveal">
-      <span class="orb" style="background:#b8873f;right:-15%;bottom:-15%"></span>
-      <div>
-        <div class="svc__icon-lg"><svg aria-hidden="true"><use href="#i-localisation"/></svg></div>
-        <div class="big-ar" lang="ar" dir="rtl">توطين</div>
-        <div class="big-en">Localisation</div>
+      <!-- Translation -->
+      <div class="svc-panel" role="tabpanel" id="translation" aria-labelledby="tab-translation" tabindex="0">
+        <div class="svc-panel__text">
+          <span class="eyebrow">01 · Written</span>
+          <h2>Arabic &amp; English Translation</h2>
+          <p class="ar-name" lang="ar">الترجمة التحريرية</p>
+          <p class="lead">Precise English ⇄ Arabic translation that keeps the meaning, tone and terminology of your original.</p>
+          <ul class="check-list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Human translation, checked twice</strong> — proof-read against the source.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Consistent terminology</strong> for legal, medical, housing &amp; public-sector texts.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Formatting preserved</strong> so it looks like the original.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Confidential</strong> from start to finish.</span></li>
+          </ul>
+          <div class="svc__examples" aria-label="Typical documents"><span>Letters</span><span>Certificates</span><span>Reports</span><span>Forms</span><span>Tenancy documents</span><span>Leaflets</span></div>
+          <a class="btn btn--gold" href="quote.html?service=translation">Quote for translation <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="svc-panel__media">
+          <div class="video-frame" data-video>
+            <span class="video-frame__badge">▶ Translation, explained</span>
+            <video preload="none" playsinline poster="assets/video/svc-translation-poster.jpg" aria-label="Translation explainer video">
+              <source src="assets/video/svc-translation.mp4" type="video/mp4">
+              <track kind="captions" src="assets/video/svc-translation.vtt" srclang="en" label="English" default>
+              <track kind="captions" src="assets/video/svc-translation.ar.vtt" srclang="ar" label="العربية">
+            </video>
+            <button class="video-play" type="button" aria-label="Play the translation explainer video"><span class="video-play__btn"><svg aria-hidden="true"><use href="#i-play"/></svg></span></button>
+          </div>
+          <details class="transcript"><summary><svg width="18" height="18" aria-hidden="true"><use href="#i-file"/></svg>Video transcript</summary><p>A letter, a certificate, a report. In English and Arabic, every word counts. Translation covers letters, forms, tenancy and personal documents, translated by a professional linguist, then proof-read against the source. Terminology stays consistent. Formatting is preserved. And your files stay confidential. Send your document, get a fixed quote, and receive an accurate translation by email. Get a free quote at wordlinks.ie.</p></details>
+        </div>
       </div>
-      <svg class="arc" viewBox="0 0 300 30" aria-hidden="true"><path d="M2 28 Q150 -12 298 28" fill="none" stroke="#b8873f" stroke-width="2"/></svg>
-    </div>
-    <div>
-      <span class="eyebrow reveal">03 · On screen</span>
-      <h2 class="h-1 reveal" data-delay="1">Localisation</h2>
-      <p class="ar-name reveal" data-delay="1" lang="ar" dir="rtl">التوطين</p>
-      <p class="lead reveal" data-delay="2">Make your website, app or campaign feel as if it were created for Arabic-speaking audiences from the very start.</p>
-      <ul class="check-list reveal" data-delay="3">
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Right-to-left review</strong> of layouts, menus, icons and buttons.</span></li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Cultural adaptation</strong> of wording, examples, imagery and calls to action.</span></li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Local conventions</strong> for dates, numbers, names and addresses.</span></li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Final in-context check</strong> so nothing breaks once it’s live.</span></li>
-      </ul>
-      <div class="svc__examples reveal" data-delay="3" aria-label="Typical projects">
-        <span>Websites</span><span>Apps</span><span>Leaflets &amp; posters</span><span>Marketing</span><span>Social media</span><span>Signage</span>
-      </div>
-      <a class="btn btn--gold reveal" href="quote.html?service=localisation">Quote for localisation <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-  </article>
 
-  <!-- Intercultural advisory -->
-  <article class="svc svc--flip" id="intercultural-advisory">
-    <div class="svc__visual reveal">
-      <span class="orb" style="background:#3fa59b;left:-10%;top:-10%"></span>
-      <div>
-        <div class="svc__icon-lg"><svg aria-hidden="true"><use href="#i-intercultural"/></svg></div>
-        <div class="big-ar" lang="ar" dir="rtl">تواصل</div>
-        <div class="big-en">Intercultural Advisory</div>
+      <!-- Interpreting -->
+      <div class="svc-panel" role="tabpanel" id="interpreting" aria-labelledby="tab-interpreting" tabindex="0" hidden>
+        <div class="svc-panel__text">
+          <span class="eyebrow">02 · Spoken</span>
+          <h2>Arabic Interpreting</h2>
+          <p class="ar-name" lang="ar">الترجمة الفورية</p>
+          <p class="lead">A calm, professional voice in the room — or on the line — so both sides speak naturally and are fully understood.</p>
+          <ul class="check-list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Face-to-face</strong> across Ireland, or <strong>phone &amp; video</strong> anywhere.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Impartial and accurate</strong> — nothing added, nothing left out.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Experienced in sensitive settings</strong>: migration, housing, health, family.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Prepared in advance</strong> — share context and key terms beforehand.</span></li>
+          </ul>
+          <div class="svc__examples" aria-label="Typical settings"><span>Appointments</span><span>Meetings</span><span>Interviews</span><span>Case work</span><span>Community events</span></div>
+          <a class="btn btn--gold" href="quote.html?service=interpreting">Book an interpreter <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="svc-panel__media">
+          <div class="video-frame" data-video>
+            <span class="video-frame__badge">▶ Interpreting, explained</span>
+            <video preload="none" playsinline poster="assets/video/svc-interpreting-poster.jpg" aria-label="Interpreting explainer video">
+              <source src="assets/video/svc-interpreting.mp4" type="video/mp4">
+              <track kind="captions" src="assets/video/svc-interpreting.vtt" srclang="en" label="English" default>
+              <track kind="captions" src="assets/video/svc-interpreting.ar.vtt" srclang="ar" label="العربية">
+            </video>
+            <button class="video-play" type="button" aria-label="Play the interpreting explainer video"><span class="video-play__btn"><svg aria-hidden="true"><use href="#i-play"/></svg></span></button>
+          </div>
+          <details class="transcript"><summary><svg width="18" height="18" aria-hidden="true"><use href="#i-file"/></svg>Video transcript</summary><p>Two people, two languages, one conversation that matters. Interpreting is spoken English and Arabic, face to face across Ireland, or by phone and video, anywhere. Appointments, meetings, interviews, case work and community settings. The interpreter stays impartial. Everything said is interpreted. Nothing added, nothing left out. Tip: share the context and key terms beforehand. Get a free quote at wordlinks.ie.</p></details>
+        </div>
       </div>
-      <svg class="arc" viewBox="0 0 300 30" aria-hidden="true"><path d="M2 28 Q150 -12 298 28" fill="none" stroke="#3fa59b" stroke-width="2"/></svg>
-    </div>
-    <div>
-      <span class="eyebrow reveal">04 · Between cultures</span>
-      <h2 class="h-1 reveal" data-delay="1">Intercultural Advisory</h2>
-      <p class="ar-name reveal" data-delay="1" lang="ar" dir="rtl">الاستشارات بين الثقافات</p>
-      <p class="lead reveal" data-delay="2">Language is only half of communication. We help your team understand the cultural context behind it — and build trust with the communities you serve.</p>
-      <ul class="check-list reveal" data-delay="3">
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Practical briefings</strong> for front-line staff working with Arabic-speaking clients.</span></li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Communication review</strong> of letters, services and processes for cultural fit.</span></li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Mediation support</strong> where misunderstandings have built up.</span></li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Real-world experience</strong> from housing, migration and community work in Ireland.</span></li>
-      </ul>
-      <div class="svc__examples reveal" data-delay="3" aria-label="Who it helps">
-        <span>Housing providers</span><span>Public services</span><span>NGOs</span><span>Health teams</span><span>Schools</span><span>Employers</span>
-      </div>
-      <a class="btn btn--gold reveal" href="quote.html?service=intercultural-advisory">Talk about advisory <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-  </article>
-</div>
 
-<section class="section section--navy">
-  <div class="container">
-    <div class="section-head section-head--center">
-      <span class="eyebrow reveal">Our standards</span>
-      <h2 class="h-1 reveal" data-delay="1">The same care on <span class="serif-accent">every project</span></h2>
-    </div>
-    <div class="grid features">
-      <div class="feature reveal"><svg aria-hidden="true"><use href="#i-target"/></svg><h3>Accuracy first</h3><p>Meaning, tone and terminology are checked against the source before anything is delivered.</p></div>
-      <div class="feature reveal" data-delay="1"><svg aria-hidden="true"><use href="#i-lock"/></svg><h3>Confidentiality</h3><p>Your information is never shared or uploaded to public translation tools.</p></div>
-      <div class="feature reveal" data-delay="2"><svg aria-hidden="true"><use href="#i-eye"/></svg><h3>Impartiality</h3><p>As interpreters, we stay neutral and faithful to what every person says.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section section--tight">
-  <div class="container">
-    <div class="cta-band reveal">
-      <svg class="cta-band__arc" viewBox="0 0 600 200" aria-hidden="true"><path d="M10 190 Q300 -60 590 190" fill="none" stroke="#b8873f" stroke-width="3" stroke-linecap="round" opacity=".7"/><circle cx="300" cy="65" r="9" fill="#3fa59b"/></svg>
-      <div>
-        <span class="eyebrow">Not sure which service you need?</span>
-        <h2 class="h-1">Just tell us the <span class="serif-accent">situation.</span></h2>
-        <p>Describe what you’re trying to do and we’ll recommend the simplest way to help — free, with no obligation.</p>
+      <!-- Localisation -->
+      <div class="svc-panel" role="tabpanel" id="localisation" aria-labelledby="tab-localisation" tabindex="0" hidden>
+        <div class="svc-panel__text">
+          <span class="eyebrow">03 · On screen</span>
+          <h2>Arabic Localisation</h2>
+          <p class="ar-name" lang="ar">التوطين</p>
+          <p class="lead">Websites, apps and campaigns that feel as if they were created for Arabic-speaking audiences from the start.</p>
+          <ul class="check-list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Right-to-left review</strong> of layouts, menus, icons and buttons.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Cultural adaptation</strong> of wording, examples and imagery.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Local conventions</strong> for dates, numbers, names and addresses.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>In-context check</strong> so nothing breaks once it’s live.</span></li>
+          </ul>
+          <div class="svc__examples" aria-label="Typical projects"><span>Websites</span><span>Apps</span><span>Leaflets</span><span>Marketing</span><span>Social media</span></div>
+          <a class="btn btn--gold" href="quote.html?service=localisation">Quote for localisation <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="svc-panel__media">
+          <div class="video-frame" data-video>
+            <span class="video-frame__badge">▶ Localisation, explained</span>
+            <video preload="none" playsinline poster="assets/video/svc-localisation-poster.jpg" aria-label="Localisation explainer video">
+              <source src="assets/video/svc-localisation.mp4" type="video/mp4">
+              <track kind="captions" src="assets/video/svc-localisation.vtt" srclang="en" label="English" default>
+              <track kind="captions" src="assets/video/svc-localisation.ar.vtt" srclang="ar" label="العربية">
+            </video>
+            <button class="video-play" type="button" aria-label="Play the localisation explainer video"><span class="video-play__btn"><svg aria-hidden="true"><use href="#i-play"/></svg></span></button>
+          </div>
+          <details class="transcript"><summary><svg width="18" height="18" aria-hidden="true"><use href="#i-file"/></svg>Video transcript</summary><p>Your website works in English. But for Arabic-speaking readers, translation alone is not enough. Localisation adapts websites, apps, leaflets and campaigns for Arabic-speaking audiences. Arabic reads right to left, so the whole layout is reviewed and mirrored. Wording is natural and culturally fitting. Dates, numbers and names follow local conventions. Then comes a final check, in context. Get a free quote at wordlinks.ie.</p></details>
+        </div>
       </div>
-      <div class="btn-row">
-        <a class="btn btn--gold" href="quote.html">Get a Free Quote <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="btn btn--ghost-light" href="contact.html">Contact us</a>
+
+      <!-- Intercultural advisory -->
+      <div class="svc-panel" role="tabpanel" id="intercultural-advisory" aria-labelledby="tab-intercultural-advisory" tabindex="0" hidden>
+        <div class="svc-panel__text">
+          <span class="eyebrow">04 · Between cultures</span>
+          <h2>Intercultural Advisory</h2>
+          <p class="ar-name" lang="ar">الاستشارات بين الثقافات</p>
+          <p class="lead">Language is only half of communication. We help your team understand the context behind it — and build trust.</p>
+          <ul class="check-list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Practical briefings</strong> for front-line staff.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Communication review</strong> of letters, services and processes.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Support</strong> where misunderstandings have built up.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Real experience</strong> from housing, migration and community work in Ireland.</span></li>
+          </ul>
+          <div class="svc__examples" aria-label="Who it helps"><span>Housing providers</span><span>Public services</span><span>NGOs</span><span>Health teams</span><span>Schools</span></div>
+          <a class="btn btn--gold" href="quote.html?service=intercultural-advisory">Talk about advisory <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="svc-panel__media">
+          <div class="video-frame" data-video>
+            <span class="video-frame__badge">▶ Intercultural advisory, explained</span>
+            <video preload="none" playsinline poster="assets/video/svc-intercultural-advisory-poster.jpg" aria-label="Intercultural advisory explainer video">
+              <source src="assets/video/svc-intercultural-advisory.mp4" type="video/mp4">
+              <track kind="captions" src="assets/video/svc-intercultural-advisory.vtt" srclang="en" label="English" default>
+              <track kind="captions" src="assets/video/svc-intercultural-advisory.ar.vtt" srclang="ar" label="العربية">
+            </video>
+            <button class="video-play" type="button" aria-label="Play the intercultural advisory explainer video"><span class="video-play__btn"><svg aria-hidden="true"><use href="#i-play"/></svg></span></button>
+          </div>
+          <details class="transcript"><summary><svg width="18" height="18" aria-hidden="true"><use href="#i-file"/></svg>Video transcript</summary><p>Language is only half of communication. The other half is context. Intercultural advisory helps your team work well with Arabic-speaking clients. Practical briefings for front-line staff. A review of letters, services and processes for cultural fit. And help where misunderstandings have built up. It is grounded in real housing, migration and community work in Ireland. Get a free quote at wordlinks.ie.</p></details>
+        </div>
       </div>
     </div>
   </div>

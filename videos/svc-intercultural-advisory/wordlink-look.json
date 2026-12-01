@@ -1,0 +1,15 @@
+{
+  "extends": "studio",
+  "name": "wordlink",
+  "bg": "#FAF8F3",
+  "ink": "#14215E",
+  "muted": "#4A5478",
+  "accent": "orange",
+  "colors": { "orange": "#9A6E2E", "teal": "#2E8C83", "blue": "#14215E" },
+  "fonts": {
+    "display": { "family": "Outfit", "weight": 700 },
+    "body": { "family": "Outfit", "weight": 500 },
+    "hand": { "family": "Noto Kufi Arabic", "weight": 700 }
+  },
+  "transition": "fade"
+}

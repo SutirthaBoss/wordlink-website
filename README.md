@@ -1,5 +1,7 @@
 # WordLink website
 
+**Live preview:** https://sutirthaboss.github.io/wordlink-website/ · **Repo:** https://github.com/SutirthaBoss/wordlink-website
+
 A static website for **WordLink — English–Arabic Translation, Interpreting, Localisation & Intercultural Advisory** (Ireland).
 It has no server and no database, so it runs **free on GitHub Pages** under the custom domain **www.wordlinks.ie**.
 
@@ -19,6 +21,14 @@ It has no server and no database, so it runs **free on GitHub Pages** under the 
 - **Phone number**: shows `089 233 7122` in Ireland and `+353 89 233 7122` everywhere else.
 - **Live link card**: the visitor's local time beside Dublin time, the distance, the time difference and whether WordLink is open now. Visitors can change their country if it's wrong.
 - **Office hours** for the "available now" badge are set at the top of `assets/js/experience.js` (`OFFICE`, currently Mon–Fri 09:00–18:00 Irish time).
+
+### One-screen design
+Every page is a single app-like screen. On laptops and desktops everything fits without scrolling: the layout and type scale with both window width and height, and it was tested at 1024×700, 1280×720, 1366×650, 1440×820, 1536×760 and 1920×960. Smaller windows scroll inside the screen area only. Phones get a bottom tab bar (Home · Services · About · Contact · Quote).
+
+### Videos
+- `assets/video/wordlink-explainer.mp4`: 1-minute intro (Home → "Watch 1-min intro").
+- `assets/video/svc-translation.mp4`, `svc-interpreting.mp4`, `svc-localisation.mp4`, `svc-intercultural-advisory.mp4`: about 35 s each, one per service on the Services screen.
+- All videos have English and Arabic subtitles, on-page transcripts, `VideoObject` schema and a video sitemap.
 
 ### Effects
 Branded page transitions (a navy curtain with the gold arc), a floating English/Arabic letter constellation in the hero, a bilingual word marquee, magnetic buttons, 3D-tilt service cards, a scroll-drawn "how it works" line, a back-to-top button and Arabic captions on the video. All motion switches off for people who turn on "reduce motion" on their device.
@@ -43,7 +53,7 @@ Branded page transitions (a navy curtain with the gold arc), a floating English/
    - **Branch:** `main`, folder **/ (root)**, then **Save**.
 4. After about a minute the site is live at `https://<your-username>.github.io/wordlink-website/`.
 
-> The `CNAME` file already contains `www.wordlinks.ie`, so GitHub will set up the custom domain automatically. Do step 2 below so it resolves.
+> The site is already published at **https://sutirthaboss.github.io/wordlink-website/**. To push changes later: `node build.mjs`, then commit and push. GitHub Pages redeploys in about a minute.
 
 ## 2. Point the domain wordlinks.ie at GitHub (redirect)
 
@@ -60,7 +70,7 @@ Log in to wherever **wordlinks.ie** was bought (e.g. Blacknight, Register365, Go
 
 Then, back in **GitHub → Settings → Pages**:
 
-1. **Custom domain:** `www.wordlinks.ie`, then **Save**. GitHub runs a DNS check, which can take from a few minutes up to 24 hours.
+1. **Custom domain:** `www.wordlinks.ie`, then **Save**. GitHub adds a `CNAME` file to the repo for you. Pull it, or recreate it locally with `echo www.wordlinks.ie > CNAME`, so the next push keeps it. GitHub runs a DNS check, which can take from a few minutes up to 24 hours.
 2. Tick **Enforce HTTPS** once it becomes available. The free SSL certificate is issued automatically.
 
 Result: `wordlinks.ie`, `http://…` and the `github.io` address all **redirect automatically** to `https://www.wordlinks.ie`.
@@ -117,12 +127,15 @@ python3 -m http.server 8080
 
 …then open <http://localhost:8080>.
 
-## 6. The explainer video
+## 6. The explainer videos
 
-`assets/video/wordlink-explainer.mp4` (64 s, with English captions in `.vtt`) was made with [explainroo](https://www.explainroo.com) from `videos/wordlink-explainer/` (`script.md` holds the narration and `scenes.js` the visuals). To change the wording and re-render:
+The videos were made with [explainroo](https://www.explainroo.com) from the projects in `videos/` (`script.md` holds the narration and `scenes.js` the visuals). To change the wording and re-render one, for example:
 
 ```bash
 npx --yes explainroo render videos/wordlink-explainer
 ```
 
-Then copy the new `out/video.mp4` over `assets/video/wordlink-explainer.mp4`.
+Then copy the new `out/video.mp4` over the matching file in `assets/video/`, re-encoding it to 1280×720 if needed.
+
+## 7. SEO results
+Lighthouse (local build) gives **SEO 100**, **Accessibility 100** and **Best Practices 100** on the English and Arabic pages. Performance is 79–97 locally; GitHub Pages adds the compression the local server lacks.

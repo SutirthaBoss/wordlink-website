@@ -1,0 +1,43 @@
+{
+  "title": "Intercultural advisory, explained",
+  "theme": "wordlink-look.json",
+  "size": "16:9",
+  "voice": "bf_emma",
+  "music": {
+    "volume": 0.35
+  },
+  "captions": "auto",
+  "watermark": false,
+  "defaults": "0.6",
+  "brand": {
+    "accent": "#B8873F",
+    "background": "#FAF8F3",
+    "ink": "#14215E",
+    "font": "Outfit",
+    "headline": "Outfit"
+  },
+  "fonts": [
+    {
+      "family": "Outfit",
+      "src": "assets/fonts/Outfit.ttf",
+      "weight": "100 900"
+    },
+    {
+      "family": "Noto Kufi Arabic",
+      "src": "assets/fonts/NotoKufiArabic.ttf",
+      "weight": "100 900"
+    }
+  ],
+  "heard": {
+    "Adil": [
+      "Adel"
+    ],
+    "Dennaoui": [
+      "Denayoyui",
+      "Denayoiui"
+    ],
+    "front line": [
+      "frontline"
+    ]
+  }
+}

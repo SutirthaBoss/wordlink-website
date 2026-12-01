@@ -382,18 +382,86 @@
     });
   }
 
-  /* ===================== BACK TO TOP ===================== */
-  var top = document.createElement("button");
-  top.type = "button";
-  top.className = "to-top";
-  top.setAttribute("aria-label", LANG === "ar" ? "العودة إلى الأعلى" : "Back to top");
-  top.innerHTML = '<svg aria-hidden="true"><use href="#i-arrow"/></svg>';
-  document.body.appendChild(top);
-  top.addEventListener("click", function () {
-    window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
-    var skip = document.querySelector(".logo"); if (skip) skip.focus({ preventScroll: true });
+  /* ===================== SERVICE TABS (services page) ===================== */
+  var tabsWrap = document.querySelector("[data-svc-tabs]");
+  if (tabsWrap) {
+    var tabs = Array.prototype.slice.call(tabsWrap.querySelectorAll('[role="tab"]'));
+    var select = function (tab, focus, fromHash) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute("aria-selected", String(on));
+        t.tabIndex = on ? 0 : -1;
+        var panel = document.getElementById(t.getAttribute("aria-controls"));
+        if (!panel) return;
+        if (on) {
+          if (panel.hidden) { panel.hidden = false; panel.classList.remove("is-entering"); void panel.offsetWidth; panel.classList.add("is-entering"); }
+        } else {
+          panel.hidden = true;
+          panel.querySelectorAll("video").forEach(function (v) { v.pause(); });
+        }
+      });
+      if (focus) tab.focus();
+      var strip = tab.parentElement;
+      if (strip && strip.scrollWidth > strip.clientWidth) {
+        var r = tab.getBoundingClientRect(), sr = strip.getBoundingClientRect();
+        strip.scrollBy({ left: (r.left + r.width / 2) - (sr.left + sr.width / 2), behavior: reduceMotion ? "auto" : "smooth" });
+      }
+      if (!fromHash && history.replaceState) history.replaceState(null, "", "#" + tab.getAttribute("aria-controls"));
+    };
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { select(t, false); });
+      t.addEventListener("keydown", function (e) {
+        var k = e.key, n = null;
+        if (k === "ArrowDown" || k === "ArrowRight") n = tabs[(i + 1) % tabs.length];
+        if (k === "ArrowUp" || k === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (k === "Home") n = tabs[0];
+        if (k === "End") n = tabs[tabs.length - 1];
+        if (n) { e.preventDefault(); select(n, true); }
+      });
+    });
+    var fromHash = function () {
+      var id = decodeURIComponent(location.hash.slice(1));
+      var t = tabs.filter(function (x) { return x.getAttribute("aria-controls") === id; })[0];
+      if (t) { select(t, false, true); var m = document.querySelector(".app-main"); var top0 = function () { if (m) m.scrollTop = 0; window.scrollTo(0, 0); }; top0(); requestAnimationFrame(top0); setTimeout(top0, 60); }
+    };
+    fromHash();
+    window.addEventListener("hashchange", fromHash);
+  }
+
+  /* ===================== VIDEO MODAL (home intro) ===================== */
+  document.querySelectorAll("[data-open-video]").forEach(function (btn) {
+    var dlg = document.getElementById(btn.getAttribute("data-open-video"));
+    if (!dlg || typeof dlg.showModal !== "function") return;
+    var vid = dlg.querySelector("video");
+    btn.addEventListener("click", function () {
+      dlg.showModal();
+      if (vid) { var p = vid.play(); if (p && p.catch) p.catch(function () {}); }
+    });
+    dlg.querySelector("[data-close-video]").addEventListener("click", function () { dlg.close(); });
+    dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener("close", function () { if (vid) vid.pause(); btn.focus(); });
   });
-  window.addEventListener("scroll", function () { top.classList.toggle("is-visible", window.scrollY > 900); }, { passive: true });
+
+  /* ===================== FOOTER MINI CLOCK ===================== */
+  var mini = document.querySelector("[data-mini-clock]");
+  function paintMini() {
+    if (!mini) return;
+    var now = new Date(), open = isOpen(now);
+    mini.classList.toggle("is-open", open);
+    mini.innerHTML = '<i aria-hidden="true"></i>' + (LANG === "ar" ? "دبلن " : "Dublin ") + '<bdi dir="ltr">' + timeIn(OFFICE.tz, now) + "</bdi> · " + (open ? T.open : (LANG === "ar" ? "خارج ساعات العمل" : "Outside office hours"));
+  }
+  paintMini(); setInterval(paintMini, 30000);
+
+  /* ===================== TILE SPOTLIGHT ===================== */
+  if (!reduceMotion) {
+    document.querySelectorAll(".svc-tile").forEach(function (c) {
+      c.addEventListener("pointermove", function (e) {
+        var r = c.getBoundingClientRect();
+        c.style.setProperty("--mx", (e.clientX - r.left) + "px");
+        c.style.setProperty("--my", (e.clientY - r.top) + "px");
+      });
+    });
+  }
 
   // Show everything when printing
   window.addEventListener("beforeprint", function () { document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("is-in"); }); });
