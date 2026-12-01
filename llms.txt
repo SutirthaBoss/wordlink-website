@@ -1,0 +1,26 @@
+# WordLink
+
+> WordLink (WordLink Translation & Language Services) is an English–Arabic language service based in Ireland, founded by Adil Dennaoui. It provides translation, interpreting, localisation and intercultural advisory for organisations and individuals across Ireland.
+
+Key facts:
+- Languages: English and Arabic, both directions (English → Arabic, Arabic → English).
+- Area served: in person across Ireland; remote interpreting (video/phone) and digital translation delivery for clients worldwide, including the Arab world.
+- Founder: Adil Dennaoui — former Interpreter & Translator with the International Organization for Migration (IOM) Ireland; former Translator, Interpreter & Intercultural Adviser with Respond Housing Association, Ireland.
+- Contact: phone +353 89 233 7122 (089 233 7122), email info@wordlinks.ie, website https://www.wordlinks.ie
+- Quotes are free and no-obligation: https://www.wordlinks.ie/quote.html
+
+## Pages
+- [Home](https://www.wordlinks.ie/): overview, explainer video, how it works, FAQ
+- [Services](https://www.wordlinks.ie/services.html): Translation, Interpreting, Localisation, Intercultural Advisory
+- [About](https://www.wordlinks.ie/about.html): Adil Dennaoui's background and WordLink's values
+- [Contact](https://www.wordlinks.ie/contact.html): phone, email, contact form
+- [Get a Quote](https://www.wordlinks.ie/quote.html): quote request form with document upload
+
+## Arabic version (النسخة العربية)
+- [الرئيسية](https://www.wordlinks.ie/ar/): the full site is also available in Arabic under /ar/
+
+## Services
+- [Translation](https://www.wordlinks.ie/services.html#translation): human English–Arabic translation of letters, certificates, reports, forms, tenancy and personal documents; proof-read against the source; confidential.
+- [Interpreting](https://www.wordlinks.ie/services.html#interpreting): face-to-face, phone and video interpreting for appointments, meetings, interviews, case work and community settings.
+- [Localisation](https://www.wordlinks.ie/services.html#localisation): adapting websites, apps, leaflets and marketing for Arabic-speaking audiences, including right-to-left layout and cultural adaptation.
+- [Intercultural Advisory](https://www.wordlinks.ie/services.html#intercultural-advisory): briefings and communication reviews that help organisations serve Arabic-speaking clients and communities.

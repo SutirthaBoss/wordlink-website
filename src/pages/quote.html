@@ -1,0 +1,119 @@
+<!--meta
+{
+  "title": "Get a Free Quote | English–Arabic Translation & Interpreting — WordLink",
+  "description": "Request a free, no-obligation quote for English–Arabic translation, interpreting, localisation or intercultural advisory. Upload your document securely.",
+  "path": "/quote.html",
+  "nav": "quote",
+  "crumb": "Get a Quote",
+  "order": 5,
+  "schema": []
+}
+-->
+<section class="page-hero">
+  <svg class="page-hero__arc" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 Q720 -40 1440 120 Z" fill="#faf8f3"/><path class="draw-arc" pathLength="1" d="M0 118 Q720 -42 1440 118" fill="none" stroke="#b8873f" stroke-width="2"/></svg>
+  <span class="page-hero__ar" aria-hidden="true">عرض سعر</span>
+  <div class="container">
+    <ol class="breadcrumb" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Get a Quote</li></ol>
+    <span class="eyebrow">Free &amp; no obligation</span>
+    <h1 class="h-1">Get your <span class="serif-accent">free quote</span></h1>
+    <p class="lead">Tell us a little about what you need. You’ll receive a clear, fixed price and timeline — personally, from Adil.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid contact-grid--quote">
+    <div class="form-card reveal">
+      <form name="quote" method="POST" action="https://formsubmit.co/info@wordlinks.ie" enctype="multipart/form-data" data-wl-form data-subject="Quote request" novalidate>
+        <input type="hidden" name="_subject" value="New quote request — WordLink">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://www.wordlinks.ie/thank-you.html">
+        <input type="hidden" name="form" value="quote">
+        <p class="sr-only" aria-hidden="true"><label>Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
+        <div class="form-grid">
+          <fieldset class="field full service-picker">
+            <legend>Which service do you need? *</legend>
+            <label class="service-option"><input type="radio" name="service" value="translation" required><span><svg aria-hidden="true"><use href="#i-translation"/></svg>Translation</span></label>
+            <label class="service-option"><input type="radio" name="service" value="interpreting"><span><svg aria-hidden="true"><use href="#i-interpreting"/></svg>Interpreting</span></label>
+            <label class="service-option"><input type="radio" name="service" value="localisation"><span><svg aria-hidden="true"><use href="#i-localisation"/></svg>Localisation</span></label>
+            <label class="service-option"><input type="radio" name="service" value="intercultural-advisory"><span><svg aria-hidden="true"><use href="#i-intercultural"/></svg>Intercultural Advisory</span></label>
+            <span class="field__error" style="grid-column:1/-1">Please choose a service.</span>
+          </fieldset>
+          <div class="field">
+            <label for="q-name">Name *</label>
+            <input id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="q-name-err">
+            <span class="field__error" id="q-name-err">Please enter your name.</span>
+          </div>
+          <div class="field">
+            <label for="q-org">Organisation <span class="opt">(optional)</span></label>
+            <input id="q-org" name="organisation" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="q-email">Email *</label>
+            <input id="q-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="q-email-err">
+            <span class="field__error" id="q-email-err">Please enter a valid email address.</span>
+          </div>
+          <div class="field">
+            <label for="q-phone">Phone *</label>
+            <input id="q-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="q-phone-err">
+            <span class="field__error" id="q-phone-err">Please enter a phone number we can reach you on.</span>
+          </div>
+          <div class="field">
+            <label for="q-direction">Language direction</label>
+            <select id="q-direction" name="direction">
+              <option value="English to Arabic">English → Arabic</option>
+              <option value="Arabic to English">Arabic → English</option>
+              <option value="Both directions">Both directions</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="q-deadline">Deadline or date needed <span class="opt">(optional)</span></label>
+            <input id="q-deadline" name="deadline" type="date">
+          </div>
+          <div class="field full">
+            <label for="q-message">Tell us about your project *</label>
+            <textarea id="q-message" name="message" required aria-describedby="q-message-err" placeholder="E.g. a 3-page tenancy letter to translate, or a 1-hour appointment in Cork that needs an interpreter."></textarea>
+            <span class="field__error" id="q-message-err">Please describe what you need.</span>
+          </div>
+          <div class="field full">
+            <span id="q-files-label" style="font-weight:600;font-size:15px;color:var(--navy)">Upload documents <span class="opt">(optional)</span></span>
+            <label class="dropzone">
+              <svg aria-hidden="true"><use href="#i-upload"/></svg>
+              <span><strong>Click to upload</strong> or drag files here</span>
+              <span class="field__hint">PDF, Word, images · up to 8 MB in total</span>
+              <input type="file" name="attachment" multiple accept=".pdf,.doc,.docx,.txt,.rtf,.odt,.jpg,.jpeg,.png,.xls,.xlsx,.ppt,.pptx" aria-labelledby="q-files-label">
+            </label>
+            <ul class="file-list" aria-live="polite"></ul>
+            <span class="field__error">Files are larger than 8 MB in total — please email large files to info@wordlinks.ie.</span>
+          </div>
+          <div class="full">
+            <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>I agree that WordLink may use these details and files to prepare my quote. *</span></label>
+          </div>
+          <div class="full">
+            <button class="btn btn--gold btn--block" type="submit">Request my free quote <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <p class="form-note"><svg aria-hidden="true"><use href="#i-lock"/></svg>Your documents are treated as strictly confidential.</p>
+          </div>
+        </div>
+        <div class="form-status" role="status" tabindex="-1"></div>
+      </form>
+    </div>
+
+    <aside class="quote-aside">
+      <div class="aside-card reveal" data-delay="1">
+        <h2>What happens next</h2>
+        <ol>
+          <li><span><strong>We review your request</strong> and any documents you send.</span></li>
+          <li><span><strong>You get a fixed quote</strong> and timeline — no hidden extras.</span></li>
+          <li><span><strong>Approve and relax.</strong> Accurate work, delivered on time.</span></li>
+        </ol>
+      </div>
+      <a class="contact-card reveal" data-delay="2" href="tel:+353892337122">
+        <span class="contact-card__icon"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
+        <span><small>Prefer to talk?</small><strong>089 233 7122</strong></span>
+      </a>
+      <a class="contact-card reveal" data-delay="3" href="mailto:info@wordlinks.ie">
+        <span class="contact-card__icon"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>
+        <span><small>Or email</small><strong>info@wordlinks.ie</strong></span>
+      </a>
+    </aside>
+  </div>
+</section>

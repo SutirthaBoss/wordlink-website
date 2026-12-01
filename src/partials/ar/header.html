@@ -1,0 +1,38 @@
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html" aria-label="WordLink — الصفحة الرئيسية">
+      <span class="logo__word" lang="en" dir="ltr">WordL<span class="logo__i">ı</span>nk</span>
+      <svg class="logo__arc" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><path d="M1 7 Q50 -3 99 7" fill="none" stroke="#b8873f" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </a>
+    <nav class="nav" aria-label="القائمة الرئيسية">
+      <a class="nav__link" href="index.html"{{current:home}}>الرئيسية</a>
+      <a class="nav__link" href="services.html"{{current:services}}>الخدمات</a>
+      <a class="nav__link" href="about.html"{{current:about}}>من نحن</a>
+      <a class="nav__link" href="contact.html"{{current:contact}}>تواصل معنا</a>
+    </nav>
+    <div class="header-actions">
+      <a class="lang-switch" href="{{alt}}" hreflang="en" lang="en" data-lang-switch="en">English</a>
+      <a class="header-phone" href="tel:+353892337122" aria-label="اتصل بـ WordLink على الرقم 089 233 7122"><svg aria-hidden="true"><use href="#i-phone"/></svg><span><bdi dir="ltr">089 233 7122</bdi></span></a>
+      <a class="btn btn--gold btn--sm" href="quote.html"{{current:quote}}>اطلب عرض سعر <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="فتح القائمة"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <a class="m-link" href="index.html"{{current:home}}>الرئيسية <svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <a class="m-link" href="services.html"{{current:services}}>الخدمات <svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <div class="m-sub">
+    <a href="services.html#translation">الترجمة التحريرية</a>
+    <a href="services.html#interpreting">الترجمة الفورية</a>
+    <a href="services.html#localisation">التوطين</a>
+    <a href="services.html#intercultural-advisory">الاستشارات بين الثقافات</a>
+  </div>
+  <a class="m-link" href="about.html"{{current:about}}>من نحن <svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <a class="m-link" href="contact.html"{{current:contact}}>تواصل معنا <svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <a class="btn btn--gold btn--block" href="quote.html">اطلب عرض سعر مجاني <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <div class="m-contact">
+    <a href="tel:+353892337122"><bdi dir="ltr">089 233 7122</bdi></a>
+    <a href="mailto:info@wordlinks.ie"><bdi dir="ltr">info@wordlinks.ie</bdi></a>
+  </div>
+  <a class="lang-switch lang-switch--block" href="{{alt}}" hreflang="en" lang="en" data-lang-switch="en">English version</a>
+</div>

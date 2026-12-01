@@ -1,0 +1,108 @@
+<!--meta
+{
+  "title": "Contact WordLink | Call 089 233 7122 or Email info@wordlinks.ie",
+  "description": "Contact WordLink for English–Arabic translation, interpreting, localisation or intercultural advisory in Ireland. Call 089 233 7122 or email info@wordlinks.ie.",
+  "path": "/contact.html",
+  "nav": "contact",
+  "crumb": "Contact",
+  "order": 4,
+  "schema": [
+    {"@type": "ContactPage", "@id": "https://www.wordlinks.ie/contact.html#page", "url": "https://www.wordlinks.ie/contact.html", "name": "Contact WordLink", "about": {"@id": "https://www.wordlinks.ie/#business"}}
+  ]
+}
+-->
+<section class="page-hero">
+  <svg class="page-hero__arc" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 Q720 -40 1440 120 Z" fill="#faf8f3"/><path class="draw-arc" pathLength="1" d="M0 118 Q720 -42 1440 118" fill="none" stroke="#b8873f" stroke-width="2"/></svg>
+  <span class="page-hero__ar" aria-hidden="true">تواصل</span>
+  <div class="container">
+    <ol class="breadcrumb" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Contact</li></ol>
+    <span class="eyebrow">Contact</span>
+    <h1 class="h-1">We’d love to <span class="serif-accent">hear from you</span></h1>
+    <p class="lead">Call, email or send a message below — in English or Arabic. You’ll get a personal reply from Adil.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+    <div>
+      <div class="geo-card geo-card--compact reveal" data-geo-widget style="margin-bottom:18px"></div>
+      <div class="contact-cards">
+        <a class="contact-card reveal" href="tel:+353892337122">
+          <span class="contact-card__icon"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
+          <span><small>Call</small><strong>089 233 7122</strong></span>
+        </a>
+        <a class="contact-card reveal" data-delay="1" href="mailto:info@wordlinks.ie">
+          <span class="contact-card__icon"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>
+          <span><small>Email</small><strong>info@wordlinks.ie</strong></span>
+        </a>
+        <a class="contact-card reveal" data-delay="2" href="https://www.wordlinks.ie">
+          <span class="contact-card__icon"><svg aria-hidden="true"><use href="#i-globe"/></svg></span>
+          <span><small>Website</small><strong>www.wordlinks.ie</strong></span>
+        </a>
+        <div class="contact-card reveal" data-delay="3">
+          <span class="contact-card__icon"><svg aria-hidden="true"><use href="#i-pin"/></svg></span>
+          <span><small>Service area</small><strong>Across Ireland — in person, by phone or video</strong></span>
+        </div>
+      </div>
+      <div class="aside-card reveal" style="margin-top:18px">
+        <h2 class="h-3">Need a price?</h2>
+        <p style="margin:0 0 18px">For translations, upload your document on the quote page and get a fixed, no-obligation price.</p>
+        <a class="btn btn--gold btn--block" href="quote.html">Get a Free Quote <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+
+    <div class="form-card reveal" data-delay="1">
+      <h2>Send a message</h2>
+      <p style="color:var(--muted)">Fields marked <span aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.</p>
+      <form name="contact" method="POST" action="https://formsubmit.co/info@wordlinks.ie" enctype="multipart/form-data" data-wl-form data-subject="Website message" novalidate>
+        <input type="hidden" name="_subject" value="New website message — WordLink">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://www.wordlinks.ie/thank-you.html">
+        <input type="hidden" name="form" value="contact">
+        <p class="sr-only" aria-hidden="true"><label>Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
+        <div class="form-grid">
+          <div class="field">
+            <label for="c-name">Name *</label>
+            <input id="c-name" name="name" type="text" autocomplete="name" required aria-describedby="c-name-err">
+            <span class="field__error" id="c-name-err">Please enter your name.</span>
+          </div>
+          <div class="field">
+            <label for="c-email">Email *</label>
+            <input id="c-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="c-email-err">
+            <span class="field__error" id="c-email-err">Please enter a valid email address.</span>
+          </div>
+          <div class="field">
+            <label for="c-phone">Phone <span class="opt">(optional)</span></label>
+            <input id="c-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="c-phone-err">
+            <span class="field__error" id="c-phone-err">Please check the phone number.</span>
+          </div>
+          <div class="field">
+            <label for="c-service">Service needed *</label>
+            <select id="c-service" name="service" required aria-describedby="c-service-err">
+              <option value="">Choose a service…</option>
+              <option value="translation">Translation</option>
+              <option value="interpreting">Interpreting</option>
+              <option value="localisation">Localisation</option>
+              <option value="intercultural-advisory">Intercultural Advisory</option>
+              <option value="not-sure">Not sure yet</option>
+            </select>
+            <span class="field__error" id="c-service-err">Please choose a service.</span>
+          </div>
+          <div class="field full">
+            <label for="c-message">Message *</label>
+            <textarea id="c-message" name="message" required aria-describedby="c-message-err" placeholder="How can we help?"></textarea>
+            <span class="field__error" id="c-message-err">Please add a short message.</span>
+          </div>
+          <div class="full">
+            <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>I agree that WordLink may use these details to reply to my enquiry. *</span></label>
+          </div>
+          <div class="full">
+            <button class="btn btn--gold btn--block" type="submit">Send message <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <p class="form-note"><svg aria-hidden="true"><use href="#i-lock"/></svg>Your details are kept confidential and never shared.</p>
+          </div>
+        </div>
+        <div class="form-status" role="status" tabindex="-1"></div>
+      </form>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,8 @@
+.DS_Store
+.claude/
+node_modules/
+# explainroo working files (finished videos live in assets/video/)
+videos/*/build/
+videos/*/out/
+videos/*/cache/
+videos/*/history/

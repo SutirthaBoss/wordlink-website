@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-label="WordLink">
+  <text x="210" y="80" text-anchor="middle" font-family="Outfit, 'Segoe UI', Arial, sans-serif" font-size="84" font-weight="700" letter-spacing="-3" fill="#14215e">WordL&#305;nk</text>
+  <circle cx="291" cy="22" r="7" fill="#3fa59b"/>
+  <path d="M90 108 Q210 84 330 108" fill="none" stroke="#b8873f" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "name": "WordLink — Translation & Language Services",
+  "short_name": "WordLink",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ],
+  "theme_color": "#14215e",
+  "background_color": "#faf8f3",
+  "display": "browser",
+  "start_url": "./"
+}

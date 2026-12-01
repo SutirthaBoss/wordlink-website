@@ -1,0 +1,38 @@
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html" aria-label="WordLink — home">
+      <span class="logo__word">WordL<span class="logo__i">ı</span>nk</span>
+      <svg class="logo__arc" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><path d="M1 7 Q50 -3 99 7" fill="none" stroke="#b8873f" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="nav__link" href="index.html"{{current:home}}>Home</a>
+      <a class="nav__link" href="services.html"{{current:services}}>Services</a>
+      <a class="nav__link" href="about.html"{{current:about}}>About</a>
+      <a class="nav__link" href="contact.html"{{current:contact}}>Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="lang-switch" href="{{alt}}" hreflang="ar" lang="ar" data-lang-switch="ar">العربية</a>
+      <a class="header-phone" href="tel:+353892337122" aria-label="Call WordLink on 089 233 7122"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>089 233 7122</span></a>
+      <a class="btn btn--gold btn--sm" href="quote.html"{{current:quote}}>Get a Quote <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <a class="m-link" href="index.html"{{current:home}}>Home <svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <a class="m-link" href="services.html"{{current:services}}>Services <svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <div class="m-sub">
+    <a href="services.html#translation">Translation</a>
+    <a href="services.html#interpreting">Interpreting</a>
+    <a href="services.html#localisation">Localisation</a>
+    <a href="services.html#intercultural-advisory">Intercultural Advisory</a>
+  </div>
+  <a class="m-link" href="about.html"{{current:about}}>About <svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <a class="m-link" href="contact.html"{{current:contact}}>Contact <svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <a class="btn btn--gold btn--block" href="quote.html">Get a Free Quote <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <div class="m-contact">
+    <a href="tel:+353892337122">089 233 7122</a>
+    <a href="mailto:info@wordlinks.ie">info@wordlinks.ie</a>
+  </div>
+  <a class="lang-switch lang-switch--block" href="{{alt}}" hreflang="ar" lang="ar" data-lang-switch="ar">النسخة العربية</a>
+</div>
