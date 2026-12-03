@@ -1,6 +1,6 @@
 # WordLink website
 
-**Live preview:** https://sutirthaboss.github.io/wordlink-website/ · **Repo:** https://github.com/SutirthaBoss/wordlink-website
+**Live site:** https://wordlink.ie · **Repo:** https://github.com/SutirthaBoss/wordlink-website (GitHub Pages, custom domain `wordlink.ie`)
 
 A static website for **WordLink — English–Arabic Translation, Interpreting, Localisation & Intercultural Advisory** (Ireland).
 It has no server and no database, so it runs **free on GitHub Pages** under the custom domain **wordlink.ie**.
@@ -53,46 +53,31 @@ Branded page transitions (a navy curtain with the gold arc), a floating English/
    - **Branch:** `main`, folder **/ (root)**, then **Save**.
 4. After about a minute the site is live at `https://<your-username>.github.io/wordlink-website/`.
 
-> The site is already published at **https://sutirthaboss.github.io/wordlink-website/**. To push changes later: `node build.mjs`, then commit and push. GitHub Pages redeploys in about a minute.
+> The site is published from this repo to **https://wordlink.ie**. To publish changes: `node build.mjs`, then commit and push. GitHub Pages redeploys in about a minute.
 
-## 2. Point the domain wordlink.ie at GitHub (redirect)
+## 2. Domain & DNS: how wordlink.ie is connected (done 3 Dec 2026)
 
-**Where things stand (3 Dec 2026):** `wordlink.ie` was registered on 1 Dec 2026 with **Maxer** (maxer.ie). Its nameservers (`ns1.maxer.com`, `ns2.maxer.com`) don't answer for the domain yet, so the domain has **no DNS zone**: no website and no email work on it until you set one up. The business card's `wordlinks.ie` (with an "s") was never registered, so the site uses **wordlink.ie** and **info@wordlink.ie** everywhere.
+`wordlink.ie` is registered with **Maxer** (maxer.ie). Its DNS is hosted for free on **Cloudflare**. The business card's `wordlinks.ie` (with an "s") was never registered, so the site uses **wordlink.ie** and **info@wordlink.ie** everywhere.
 
-### a) Set up DNS in Maxer
-Log in at **maxer.ie → Domains → wordlink.ie → Manage DNS / DNS Zone Editor**. If there is no zone yet, use "Activate DNS management" or ask Maxer support to create the zone. Then add:
+| Where | Setting |
+|---|---|
+| Maxer → wordlink.ie → Nameservers | Custom: `galilea.ns.cloudflare.com`, `rommy.ns.cloudflare.com` |
+| Cloudflare → wordlink.ie → DNS (Free plan) | `A @ 185.199.108.153`, `A @ 185.199.109.153`, `A @ 185.199.110.153`, `A @ 185.199.111.153`, `CNAME www sutirthaboss.github.io`, all **DNS only** (grey cloud) |
+| GitHub → Settings → Pages | Source `main` / root · Custom domain `wordlink.ie` (also the `CNAME` file) · Enforce HTTPS once the certificate is issued |
 
-| Type | Host / Name | Value |
-|---|---|---|
-| `A` | `@` | `185.199.108.153` |
-| `A` | `@` | `185.199.109.153` |
-| `A` | `@` | `185.199.110.153` |
-| `A` | `@` | `185.199.111.153` |
-| `CNAME` | `www` | `sutirthaboss.github.io` |
-| `AAAA` *(optional, IPv6)* | `@` | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` |
+- **Propagation:** after the nameserver change, the .ie registry and resolvers update within minutes to a few hours, occasionally up to 24 h.
+- **HTTPS:** GitHub issues a free certificate automatically once DNS resolves. Then tick **Enforce HTTPS** in Settings → Pages.
+- **Keep the records "DNS only":** turning on Cloudflare's orange-cloud proxy stops GitHub from renewing the certificate.
+- **Optional, recommended:** under your GitHub profile go to **Settings → Pages → Add a domain** and verify `wordlink.ie`. This stops anyone else from claiming it on GitHub.
 
-Delete any default parking `A`/`CNAME` records Maxer created for `@` or `www`.
-
-### b) Set up the mailbox info@wordlink.ie
-The contact and quote forms deliver to **info@wordlink.ie**, so the mailbox must exist. Create it in Maxer's email hosting (or Google Workspace / Microsoft 365) and add the **MX** (and SPF) records that provider gives you in the same DNS zone.
-
-### c) Tell GitHub about the domain
-In **GitHub → Settings → Pages**:
-
-1. **Custom domain:** `wordlink.ie`, then **Save**. GitHub adds a `CNAME` file to the repo for you. Run `git pull` before your next push. GitHub runs a DNS check, which can take from a few minutes up to 24 hours.
-2. Tick **Enforce HTTPS** once it becomes available. The free SSL certificate is issued automatically.
-
-Result: `www.wordlink.ie`, `http://…` and the `github.io` address all **redirect automatically** to `https://wordlink.ie`.
-
-> Don't add the custom domain in GitHub before step (a) is done. Until DNS works, GitHub would redirect the github.io preview to a domain that doesn't load.
-
-*(Optional, recommended)* Under your GitHub profile go to **Settings → Pages → Add a domain** and verify `wordlink.ie`. This stops anyone else from claiming it on GitHub.
+### Email: info@wordlink.ie
+The quote forms deliver to **info@wordlink.ie**, so that mailbox has to exist. The free option is **Cloudflare → wordlink.ie → Email → Email Routing**, which forwards info@wordlink.ie to an existing inbox such as Gmail. Cloudflare adds the MX/SPF records itself. Google Workspace or Microsoft 365 also work, using the MX records they give you.
 
 ## 3. Turn on the forms (one-time, free)
 
 GitHub Pages can't process forms itself, so the Get a Quote form (English and Arabic) uses **[FormSubmit](https://formsubmit.co)**. It's free, needs no account, and supports file uploads. Submissions are emailed to **info@wordlink.ie**.
 
-1. Once the site is live **and the info@wordlink.ie mailbox exists** (section 2b), send one test request from the **Get a Quote** page.
+1. Once the site is live **and the info@wordlink.ie mailbox exists** (section 2, Email), send one test request from the **Get a Quote** page.
 2. FormSubmit emails **info@wordlink.ie** an **"Activate form"** link. Click it. Do the same once for the Arabic quote form if asked.
 3. That's it. Every enquiry now arrives in the inbox, with any uploaded files attached, and the visitor sees `thank-you.html`.
 
