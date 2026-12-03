@@ -1,173 +1,173 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
-    <loc>https://www.wordlinks.ie/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wordlinks.ie/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.wordlinks.ie/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wordlinks.ie/"/>
+    <loc>https://wordlink.ie/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wordlink.ie/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wordlink.ie/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wordlink.ie/"/>
     <video:video>
-      <video:thumbnail_loc>https://www.wordlinks.ie/assets/video/wordlink-explainer-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://wordlink.ie/assets/video/wordlink-explainer-poster.jpg</video:thumbnail_loc>
       <video:title>How WordLink helps you be understood</video:title>
       <video:description>A one-minute explainer on WordLink's English–Arabic translation, interpreting, localisation and intercultural advisory services, and how to get a quote.</video:description>
-      <video:content_loc>https://www.wordlinks.ie/assets/video/wordlink-explainer.mp4</video:content_loc>
+      <video:content_loc>https://wordlink.ie/assets/video/wordlink-explainer.mp4</video:content_loc>
       <video:duration>64</video:duration>
       <video:publication_date>2026-12-01</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.wordlinks.ie/services.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wordlinks.ie/services.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.wordlinks.ie/ar/services.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wordlinks.ie/services.html"/>
+    <loc>https://wordlink.ie/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wordlink.ie/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wordlink.ie/ar/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wordlink.ie/services.html"/>
     <video:video>
-      <video:thumbnail_loc>https://www.wordlinks.ie/assets/video/svc-translation-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://wordlink.ie/assets/video/svc-translation-poster.jpg</video:thumbnail_loc>
       <video:title>Translation, explained — WordLink</video:title>
       <video:description>How WordLink's English–Arabic document translation works.</video:description>
-      <video:content_loc>https://www.wordlinks.ie/assets/video/svc-translation.mp4</video:content_loc>
+      <video:content_loc>https://wordlink.ie/assets/video/svc-translation.mp4</video:content_loc>
       <video:duration>36</video:duration>
       <video:publication_date>2026-12-01</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://www.wordlinks.ie/assets/video/svc-interpreting-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://wordlink.ie/assets/video/svc-interpreting-poster.jpg</video:thumbnail_loc>
       <video:title>Interpreting, explained — WordLink</video:title>
       <video:description>How WordLink's English–Arabic face-to-face, phone and video interpreting works.</video:description>
-      <video:content_loc>https://www.wordlinks.ie/assets/video/svc-interpreting.mp4</video:content_loc>
-      <video:duration>36</video:duration>
+      <video:content_loc>https://wordlink.ie/assets/video/svc-interpreting.mp4</video:content_loc>
+      <video:duration>35</video:duration>
       <video:publication_date>2026-12-01</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://www.wordlinks.ie/assets/video/svc-localisation-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://wordlink.ie/assets/video/svc-localisation-poster.jpg</video:thumbnail_loc>
       <video:title>Localisation, explained — WordLink</video:title>
       <video:description>How WordLink adapts websites, apps and campaigns for Arabic-speaking audiences.</video:description>
-      <video:content_loc>https://www.wordlinks.ie/assets/video/svc-localisation.mp4</video:content_loc>
+      <video:content_loc>https://wordlink.ie/assets/video/svc-localisation.mp4</video:content_loc>
       <video:duration>36</video:duration>
       <video:publication_date>2026-12-01</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://www.wordlinks.ie/assets/video/svc-intercultural-advisory-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://wordlink.ie/assets/video/svc-intercultural-advisory-poster.jpg</video:thumbnail_loc>
       <video:title>Intercultural advisory, explained — WordLink</video:title>
       <video:description>How WordLink helps teams communicate with and serve Arabic-speaking communities.</video:description>
-      <video:content_loc>https://www.wordlinks.ie/assets/video/svc-intercultural-advisory.mp4</video:content_loc>
+      <video:content_loc>https://wordlink.ie/assets/video/svc-intercultural-advisory.mp4</video:content_loc>
       <video:duration>34</video:duration>
       <video:publication_date>2026-12-01</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.wordlinks.ie/about.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wordlinks.ie/about.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.wordlinks.ie/ar/about.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wordlinks.ie/about.html"/>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://wordlink.ie/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wordlink.ie/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wordlink.ie/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wordlink.ie/about.html"/>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.wordlinks.ie/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wordlinks.ie/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.wordlinks.ie/ar/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wordlinks.ie/contact.html"/>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://wordlink.ie/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wordlink.ie/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wordlink.ie/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wordlink.ie/contact.html"/>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.wordlinks.ie/quote.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wordlinks.ie/quote.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.wordlinks.ie/ar/quote.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wordlinks.ie/quote.html"/>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://wordlink.ie/quote.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wordlink.ie/quote.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wordlink.ie/ar/quote.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wordlink.ie/quote.html"/>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.wordlinks.ie/ar/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wordlinks.ie/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.wordlinks.ie/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wordlinks.ie/"/>
+    <loc>https://wordlink.ie/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wordlink.ie/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wordlink.ie/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wordlink.ie/"/>
     <video:video>
-      <video:thumbnail_loc>https://www.wordlinks.ie/assets/video/wordlink-explainer-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://wordlink.ie/assets/video/wordlink-explainer-poster.jpg</video:thumbnail_loc>
       <video:title>كيف تساعدك WordLink على أن تُفهَم</video:title>
       <video:description>فيديو تعريفي مدّته دقيقة واحدة بخدمات WordLink في الترجمة التحريرية والفورية والتوطين والاستشارات بين الثقافات بين الإنجليزية والعربية، وكيفية طلب عرض سعر.</video:description>
-      <video:content_loc>https://www.wordlinks.ie/assets/video/wordlink-explainer.mp4</video:content_loc>
+      <video:content_loc>https://wordlink.ie/assets/video/wordlink-explainer.mp4</video:content_loc>
       <video:duration>64</video:duration>
       <video:publication_date>2026-12-01</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.wordlinks.ie/ar/services.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wordlinks.ie/services.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.wordlinks.ie/ar/services.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wordlinks.ie/services.html"/>
+    <loc>https://wordlink.ie/ar/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wordlink.ie/services.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wordlink.ie/ar/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wordlink.ie/services.html"/>
     <video:video>
-      <video:thumbnail_loc>https://www.wordlinks.ie/assets/video/svc-translation-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://wordlink.ie/assets/video/svc-translation-poster.jpg</video:thumbnail_loc>
       <video:title>شرح الترجمة التحريرية — WordLink</video:title>
       <video:description>كيف تعمل خدمة الترجمة التحريرية للوثائق بين الإنجليزية والعربية لدى WordLink.</video:description>
-      <video:content_loc>https://www.wordlinks.ie/assets/video/svc-translation.mp4</video:content_loc>
+      <video:content_loc>https://wordlink.ie/assets/video/svc-translation.mp4</video:content_loc>
       <video:duration>36</video:duration>
       <video:publication_date>2026-12-01</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://www.wordlinks.ie/assets/video/svc-interpreting-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://wordlink.ie/assets/video/svc-interpreting-poster.jpg</video:thumbnail_loc>
       <video:title>شرح الترجمة الفورية — WordLink</video:title>
       <video:description>كيف تعمل خدمة الترجمة الفورية بين الإنجليزية والعربية حضورياً وعبر الهاتف والفيديو لدى WordLink.</video:description>
-      <video:content_loc>https://www.wordlinks.ie/assets/video/svc-interpreting.mp4</video:content_loc>
-      <video:duration>36</video:duration>
+      <video:content_loc>https://wordlink.ie/assets/video/svc-interpreting.mp4</video:content_loc>
+      <video:duration>35</video:duration>
       <video:publication_date>2026-12-01</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://www.wordlinks.ie/assets/video/svc-localisation-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://wordlink.ie/assets/video/svc-localisation-poster.jpg</video:thumbnail_loc>
       <video:title>شرح التوطين — WordLink</video:title>
       <video:description>كيف تكيّف WordLink المواقع والتطبيقات والحملات للجمهور الناطق بالعربية.</video:description>
-      <video:content_loc>https://www.wordlinks.ie/assets/video/svc-localisation.mp4</video:content_loc>
+      <video:content_loc>https://wordlink.ie/assets/video/svc-localisation.mp4</video:content_loc>
       <video:duration>36</video:duration>
       <video:publication_date>2026-12-01</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://www.wordlinks.ie/assets/video/svc-intercultural-advisory-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://wordlink.ie/assets/video/svc-intercultural-advisory-poster.jpg</video:thumbnail_loc>
       <video:title>شرح الاستشارات بين الثقافات — WordLink</video:title>
       <video:description>كيف تساعد WordLink الفرق على التواصل مع المجتمعات الناطقة بالعربية وخدمتها.</video:description>
-      <video:content_loc>https://www.wordlinks.ie/assets/video/svc-intercultural-advisory.mp4</video:content_loc>
+      <video:content_loc>https://wordlink.ie/assets/video/svc-intercultural-advisory.mp4</video:content_loc>
       <video:duration>34</video:duration>
       <video:publication_date>2026-12-01</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.wordlinks.ie/ar/about.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wordlinks.ie/about.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.wordlinks.ie/ar/about.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wordlinks.ie/about.html"/>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://wordlink.ie/ar/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wordlink.ie/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wordlink.ie/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wordlink.ie/about.html"/>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.wordlinks.ie/ar/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wordlinks.ie/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.wordlinks.ie/ar/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wordlinks.ie/contact.html"/>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://wordlink.ie/ar/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wordlink.ie/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wordlink.ie/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wordlink.ie/contact.html"/>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.wordlinks.ie/ar/quote.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wordlinks.ie/quote.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.wordlinks.ie/ar/quote.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wordlinks.ie/quote.html"/>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://wordlink.ie/ar/quote.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wordlink.ie/quote.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://wordlink.ie/ar/quote.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wordlink.ie/quote.html"/>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

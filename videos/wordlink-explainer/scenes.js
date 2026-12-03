@@ -180,7 +180,7 @@ export default {
     const u = Math.min(w, h) / 100;
     s.camera([]);
     s.text('Get a *free quote*', { x: s.cx, y: top + h * 0.08, size: u * 10, color: NAVY, at: 0 });
-    s.box('wordlinks.ie', { id: 'web', x: left + w * 0.27, y: top + h * 0.34, size: u * 7.5, icon: 'globe', iconColor: NAVY, color: GOLD, at: 'wordlinks.ie' });
+    s.box('wordlink.ie', { id: 'web', x: left + w * 0.27, y: top + h * 0.34, size: u * 7.5, icon: 'globe', iconColor: NAVY, color: GOLD, at: 'wordlink.ie' });
     s.box('089 233 7122', { id: 'tel', x: left + w * 0.73, y: top + h * 0.34, size: u * 7.5, icon: 'phone', iconColor: NAVY, color: GOLD, at: 'call' });
     logo(s, { x: s.cx, y: top + h * 0.66, size: u * 16, at: '#end' });
     s.text('Translation · Interpreting · Localisation · Intercultural Advisory', {

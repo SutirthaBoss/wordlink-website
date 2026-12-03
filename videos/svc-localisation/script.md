@@ -13,4 +13,4 @@
 [#words] Wording is natural and culturally fitting. [#dates] Dates, numbers and names follow local conventions. [#check] Then comes a final check, in context.
 
 ## cta {hold=2.2}
-[#web] Get a free quote at {wordlinks.ie|word links dot I E}.
+[#web] Get a free quote at {wordlink.ie|word link dot I E}.

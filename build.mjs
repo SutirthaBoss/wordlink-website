@@ -6,7 +6,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = dirname(fileURLToPath(import.meta.url));
-const SITE = "https://www.wordlinks.ie";
+const SITE = "https://wordlink.ie";
 const read = (p) => readFileSync(join(root, p), "utf8");
 
 const LANGS = {
@@ -43,7 +43,7 @@ const org = {
   url: `${SITE}/`,
   logo: `${SITE}/assets/img/logo.png`,
   image: `${SITE}/assets/img/og-image.jpg`,
-  email: "info@wordlinks.ie",
+  email: "info@wordlink.ie",
   telephone: "+353 89 233 7122",
   address: { "@type": "PostalAddress", addressCountry: "IE" },
   areaServed: [{ "@type": "Country", name: "Ireland" }, { "@type": "Place", name: "Worldwide (remote services)" }],
@@ -53,7 +53,7 @@ const org = {
     "@type": "ContactPoint",
     contactType: "customer service",
     telephone: "+353 89 233 7122",
-    email: "info@wordlinks.ie",
+    email: "info@wordlink.ie",
     availableLanguage: ["English", "Arabic"],
   },
   hasOfferCatalog: {

@@ -3,7 +3,7 @@
 **Live preview:** https://sutirthaboss.github.io/wordlink-website/ · **Repo:** https://github.com/SutirthaBoss/wordlink-website
 
 A static website for **WordLink — English–Arabic Translation, Interpreting, Localisation & Intercultural Advisory** (Ireland).
-It has no server and no database, so it runs **free on GitHub Pages** under the custom domain **www.wordlinks.ie**.
+It has no server and no database, so it runs **free on GitHub Pages** under the custom domain **wordlink.ie**.
 
 | Page | File |
 |---|---|
@@ -55,37 +55,48 @@ Branded page transitions (a navy curtain with the gold arc), a floating English/
 
 > The site is already published at **https://sutirthaboss.github.io/wordlink-website/**. To push changes later: `node build.mjs`, then commit and push. GitHub Pages redeploys in about a minute.
 
-## 2. Point the domain wordlinks.ie at GitHub (redirect)
+## 2. Point the domain wordlink.ie at GitHub (redirect)
 
-Log in to wherever **wordlinks.ie** was bought (e.g. Blacknight, Register365, GoDaddy, Namecheap, Cloudflare) and open **DNS settings**. Add these records, and delete any old `A`/`CNAME` records for `@` and `www`:
+**Where things stand (3 Dec 2026):** `wordlink.ie` was registered on 1 Dec 2026 with **Maxer** (maxer.ie). Its nameservers (`ns1.maxer.com`, `ns2.maxer.com`) don't answer for the domain yet, so the domain has **no DNS zone**: no website and no email work on it until you set one up. The business card's `wordlinks.ie` (with an "s") was never registered, so the site uses **wordlink.ie** and **info@wordlink.ie** everywhere.
+
+### a) Set up DNS in Maxer
+Log in at **maxer.ie → Domains → wordlink.ie → Manage DNS / DNS Zone Editor**. If there is no zone yet, use "Activate DNS management" or ask Maxer support to create the zone. Then add:
 
 | Type | Host / Name | Value |
 |---|---|---|
-| `CNAME` | `www` | `<your-username>.github.io` |
 | `A` | `@` | `185.199.108.153` |
 | `A` | `@` | `185.199.109.153` |
 | `A` | `@` | `185.199.110.153` |
 | `A` | `@` | `185.199.111.153` |
+| `CNAME` | `www` | `sutirthaboss.github.io` |
 | `AAAA` *(optional, IPv6)* | `@` | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` |
 
-Then, back in **GitHub → Settings → Pages**:
+Delete any default parking `A`/`CNAME` records Maxer created for `@` or `www`.
 
-1. **Custom domain:** `www.wordlinks.ie`, then **Save**. GitHub adds a `CNAME` file to the repo for you. Pull it, or recreate it locally with `echo www.wordlinks.ie > CNAME`, so the next push keeps it. GitHub runs a DNS check, which can take from a few minutes up to 24 hours.
+### b) Set up the mailbox info@wordlink.ie
+The contact and quote forms deliver to **info@wordlink.ie**, so the mailbox must exist. Create it in Maxer's email hosting (or Google Workspace / Microsoft 365) and add the **MX** (and SPF) records that provider gives you in the same DNS zone.
+
+### c) Tell GitHub about the domain
+In **GitHub → Settings → Pages**:
+
+1. **Custom domain:** `wordlink.ie`, then **Save**. GitHub adds a `CNAME` file to the repo for you. Run `git pull` before your next push. GitHub runs a DNS check, which can take from a few minutes up to 24 hours.
 2. Tick **Enforce HTTPS** once it becomes available. The free SSL certificate is issued automatically.
 
-Result: `wordlinks.ie`, `http://…` and the `github.io` address all **redirect automatically** to `https://www.wordlinks.ie`.
+Result: `www.wordlink.ie`, `http://…` and the `github.io` address all **redirect automatically** to `https://wordlink.ie`.
 
-*(Optional, recommended)* Under your GitHub profile go to **Settings → Pages → Add a domain** and verify `wordlinks.ie`. This stops anyone else from claiming it on GitHub.
+> Don't add the custom domain in GitHub before step (a) is done. Until DNS works, GitHub would redirect the github.io preview to a domain that doesn't load.
+
+*(Optional, recommended)* Under your GitHub profile go to **Settings → Pages → Add a domain** and verify `wordlink.ie`. This stops anyone else from claiming it on GitHub.
 
 ## 3. Turn on the forms (one-time, free)
 
-GitHub Pages can't process forms itself, so the Contact and Quote forms use **[FormSubmit](https://formsubmit.co)**. It's free, needs no account, and supports file uploads. Submissions are emailed to **info@wordlinks.ie**.
+GitHub Pages can't process forms itself, so the Get a Quote form (English and Arabic) uses **[FormSubmit](https://formsubmit.co)**. It's free, needs no account, and supports file uploads. Submissions are emailed to **info@wordlink.ie**.
 
-1. Once the site is live, send one test message from the **Contact** page.
-2. FormSubmit emails **info@wordlinks.ie** an **"Activate form"** link. Click it. Do the same once for the **Quote** form if asked.
+1. Once the site is live **and the info@wordlink.ie mailbox exists** (section 2b), send one test request from the **Get a Quote** page.
+2. FormSubmit emails **info@wordlink.ie** an **"Activate form"** link. Click it. Do the same once for the Arabic quote form if asked.
 3. That's it. Every enquiry now arrives in the inbox, with any uploaded files attached, and the visitor sees `thank-you.html`.
 
-*Tip:* After activation, FormSubmit's email shows a random alias such as `https://formsubmit.co/abc123…`. To hide the email address from spam bots, replace `https://formsubmit.co/info@wordlinks.ie` with that alias in `src/pages/contact.html` and `src/pages/quote.html`, then rebuild (see section 5).
+*Tip:* After activation, FormSubmit's email shows a random alias such as `https://formsubmit.co/abc123…`. To hide the email address from spam bots, replace `https://formsubmit.co/info@wordlink.ie` with that alias in `src/pages/quote.html` and `src/pages/ar/quote.html`, then rebuild (see section 5).
 
 ## 4. Search engines & AI search (SEO / GEO / AEO)
 
@@ -96,7 +107,7 @@ Already built in:
 - Question-style FAQ headings with short direct answers, plus a video transcript
 
 After launch:
-1. Add the site to **Google Search Console** (<https://search.google.com/search-console>) and submit `https://www.wordlinks.ie/sitemap.xml`.
+1. Add the site to **Google Search Console** (<https://search.google.com/search-console>) and submit `https://wordlink.ie/sitemap.xml`.
 2. Do the same in **Bing Webmaster Tools**. It also feeds ChatGPT and Copilot search.
 3. Create a free **Google Business Profile** for WordLink with the same name, phone and website.
 

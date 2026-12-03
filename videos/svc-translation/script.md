@@ -13,4 +13,4 @@
 [#send] Send your document, [#quote] get a fixed quote, [#deliver] and receive an accurate translation by email.
 
 ## cta {hold=2.2}
-[#web] Get a free quote at {wordlinks.ie|word links dot I E}.
+[#web] Get a free quote at {wordlink.ie|word link dot I E}.

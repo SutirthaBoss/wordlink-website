@@ -16,4 +16,4 @@
 [#send] First, send your request. [#quote] Next, get a clear quote. [#deliver] Then receive accurate work, on time.
 
 ## cta {hold=2.2}
-[#web] Get a free quote at {wordlinks.ie|word links dot I E}, [#phone] or call {089 233 7122|oh eight nine, two three three, seven one two two}. [#end] WordLink helps you be understood in English and Arabic.
+[#web] Get a free quote at {wordlink.ie|word link dot I E}, [#phone] or call {089 233 7122|oh eight nine, two three three, seven one two two}. [#end] WordLink helps you be understood in English and Arabic.

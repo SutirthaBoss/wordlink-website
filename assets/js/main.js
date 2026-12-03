@@ -193,7 +193,7 @@
   }
 
   /* ---------- Forms ---------- */
-  var EMAIL = "info@wordlinks.ie";
+  var EMAIL = "info@wordlink.ie";
   var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
   function fieldOf(el) { return el.closest(".field") || el.closest("fieldset"); }
@@ -287,7 +287,7 @@
       // which emails it to WordLink and redirects to thank-you.html.
       // Works on GitHub Pages — no server needed.
       var next = form.querySelector('input[name="_next"]');
-      if (next && /^https?:\/\//.test(location.href) && location.hostname !== "www.wordlinks.ie" && location.hostname !== "wordlinks.ie") {
+      if (next && /^https?:\/\//.test(location.href) && location.hostname !== "www.wordlink.ie" && location.hostname !== "wordlink.ie") {
         next.value = new URL("thank-you.html", location.href).href; // preview / github.io URLs
       }
       submit.classList.add("is-loading");

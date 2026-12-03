@@ -1,4 +1,4 @@
-# WordLink — www.wordlinks.ie
+# WordLink — wordlink.ie
 User-agent: *
 Allow: /
 Disallow: /thank-you.html
@@ -21,4 +21,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://www.wordlinks.ie/sitemap.xml
+Sitemap: https://wordlink.ie/sitemap.xml

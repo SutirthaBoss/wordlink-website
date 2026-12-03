@@ -13,4 +13,4 @@
 [#roots] It is grounded in real housing, migration and community work in Ireland.
 
 ## cta {hold=2.2}
-[#web] Get a free quote at {wordlinks.ie|word links dot I E}.
+[#web] Get a free quote at {wordlink.ie|word link dot I E}.

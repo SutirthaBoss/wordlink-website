@@ -91,11 +91,11 @@ function cta(s, { name, ar }) {
   s.camera([]);
   logo(s, { x: s.cx, y: top + h * 0.17, size: u * 13, at: 0 });
   s.text('Get a *free quote*', { x: s.cx, y: top + h * 0.45, size: u * 9.5, color: NAVY, at: 'free' });
-  s.box('wordlinks.ie', { id: 'web', x: left + w * 0.3, y: top + h * 0.7, size: u * 6.8, icon: 'globe', iconColor: NAVY, color: GOLD, at: 'wordlinks.ie' });
-  s.box('089 233 7122', { id: 'tel', x: left + w * 0.7, y: top + h * 0.7, size: u * 6.8, icon: 'phone', iconColor: NAVY, color: GOLD, at: 'wordlinks.ie' });
-  s.text(name, { x: s.cx - u * 3, y: top + h * 0.93, size: u * 4.6, color: 'muted', align: 'right', at: 'wordlinks.ie' });
-  s.circle({ x: s.cx, y: top + h * 0.93, r: u * 0.8, fill: GOLD, border: false, at: 'wordlinks.ie', sfx: false });
-  arabic(s, ar, { x: s.cx + u * 3, y: top + h * 0.93, size: u * 4.4, align: 'left', at: 'wordlinks.ie' });
+  s.box('wordlink.ie', { id: 'web', x: left + w * 0.3, y: top + h * 0.7, size: u * 6.8, icon: 'globe', iconColor: NAVY, color: GOLD, at: 'wordlink.ie' });
+  s.box('089 233 7122', { id: 'tel', x: left + w * 0.7, y: top + h * 0.7, size: u * 6.8, icon: 'phone', iconColor: NAVY, color: GOLD, at: 'wordlink.ie' });
+  s.text(name, { x: s.cx - u * 3, y: top + h * 0.93, size: u * 4.6, color: 'muted', align: 'right', at: 'wordlink.ie' });
+  s.circle({ x: s.cx, y: top + h * 0.93, r: u * 0.8, fill: GOLD, border: false, at: 'wordlink.ie', sfx: false });
+  arabic(s, ar, { x: s.cx + u * 3, y: top + h * 0.93, size: u * 4.4, align: 'left', at: 'wordlink.ie' });
 }
 
 const NAME = 'Translation', AR_NAME = 'الترجمة التحريرية';
