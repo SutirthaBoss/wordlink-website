@@ -343,3 +343,76 @@ html[lang="ar"] .form-grid--dense { row-gap: clamp(6px, 1.1vh, 12px); }
 }
 @media (min-width: 961px) and (max-height: 700px) { html[lang="ar"] .svc-tab { padding-block: 5px; } }
 body.app .site-header .logo { min-height: 48px; min-width: 120px; justify-content: center; }
+
+/* ---------- Arabic is always right-to-left and right-aligned (Adil's rule, every page) ---------- */
+[lang="ar"] { direction: rtl; unicode-bidi: isolate; }
+html:not([lang="ar"]) :is(p, h1, h2, h3, h4, li, div, figcaption, blockquote, td, th)[lang="ar"] { text-align: right; }
+/* Arabic names under English service titles get their own line, aligned right */
+.svc-tile h2 .ar { flex-basis: 100%; display: block; text-align: right; }
+.svc-tab__ar[lang="ar"] { display: block; text-align: right; }
+html[lang="ar"] .screen--center .screen__inner { text-align: right; justify-items: stretch; }
+html[lang="ar"] .screen--center .btn-row { justify-content: flex-start; }
+
+/* ---------- Founder credentials (About) ---------- */
+.founder-card__creds { list-style: none; display: grid; gap: 8px; margin: 0 0 clamp(12px, 2vh, 20px); }
+.founder-card__creds li { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 600; color: #fff; line-height: 1.3; }
+.founder-card__creds svg { width: 18px; height: 18px; flex: none; color: var(--gold-300); }
+.founder-card__creds small { display: block; font-weight: 400; font-size: 12.5px; color: #b9c0e0; }
+@media (min-width: 961px) and (max-height: 720px) { .founder-card__creds small { display: none; } }
+
+/* ---------- Cookie notice ---------- */
+.cookie-note {
+  position: fixed; z-index: calc(var(--z-header) + 5); inset-inline-start: 16px; bottom: calc(var(--footer-h) + var(--tabbar-h) + 12px);
+  width: min(440px, calc(100vw - 32px)); display: flex; align-items: center; gap: 12px; padding: 12px 12px 12px 14px;
+  background: var(--navy-900); color: #dfe3f5; border-radius: 16px; box-shadow: var(--shadow-lg); font-size: 13.5px; line-height: 1.45;
+  opacity: 0; transform: translateY(14px); transition: opacity .35s var(--ease), transform .35s var(--ease);
+}
+.cookie-note.is-open { opacity: 1; transform: none; }
+.cookie-note > svg { width: 20px; height: 20px; flex: none; color: var(--gold-300); }
+.cookie-note p { margin: 0; flex: 1; }
+.cookie-note a { color: var(--gold-300); font-weight: 600; }
+.cookie-note .btn { flex: none; min-width: 64px; }
+@media (max-width: 960px) { .cookie-note { bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 10px); inset-inline: 10px; width: auto; } }
+@media (prefers-reduced-motion: reduce) { .cookie-note { transition: none; } }
+
+/* ---------- Legal pages (Privacy & Cookies) ---------- */
+.screen--legal .screen__inner { align-content: start; max-width: 1100px; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: clamp(18px, 4vw, 56px); align-items: start; }
+.legal__head { position: sticky; top: 0; }
+.legal__meta { font-size: 13.5px; color: var(--muted); margin: -4px 0 12px; }
+.legal__toc { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.legal__toc a { font-size: 13px; font-weight: 600; color: var(--navy); text-decoration: none; padding: 6px 11px; border-radius: 999px; border: 1px solid var(--line); background: #fff; min-height: 32px; display: inline-flex; align-items: center; }
+.legal__toc a:hover { border-color: var(--gold); color: var(--gold-600); }
+.legal__body { max-width: 70ch; }
+.legal__body section { padding-bottom: 18px; margin-bottom: 18px; border-bottom: 1px solid var(--line); scroll-margin-top: 16px; }
+.legal__body h2 { font-size: 19px; margin-bottom: 8px; }
+.legal__body p, .legal__body li { font-size: 15px; line-height: 1.65; color: var(--ink); }
+.legal__body ul { padding-inline-start: 20px; margin: 0 0 10px; display: grid; gap: 6px; }
+.legal__body a { color: var(--navy); font-weight: 600; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.legal__table { overflow-x: auto; margin: 6px 0 12px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.legal__table table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.legal__table th, .legal__table td { padding: 9px 12px; text-align: start; vertical-align: top; border-bottom: 1px solid var(--line); }
+.legal__table tr:last-child td { border-bottom: 0; }
+.legal__table th { background: var(--navy-100); color: var(--navy); font-weight: 600; }
+.legal__table code { font-size: 12.5px; background: var(--gold-100); padding: 2px 6px; border-radius: 6px; direction: ltr; unicode-bidi: isolate; }
+html[lang="ar"] .legal__body p, html[lang="ar"] .legal__body li { line-height: 1.85; }
+@media (max-width: 960px) { .screen--legal .screen__inner { grid-template-columns: 1fr; } .legal__head { position: static; } }
+.app-footer__legal { font-weight: 600; }
+.mobile-menu .m-contact .m-legal { font-weight: 500; color: var(--muted); font-size: 14px; }
+.consent a { color: var(--navy); font-weight: 600; }
+/* Keep the slim footer on one line now that it carries the Privacy link */
+@media (max-width: 1180px) { .app-footer__clock { display: none; } }
+/* Phones/tablets: one-line footer — © WordLink · phone · Privacy */
+@media (max-width: 900px) {
+  .app-footer__long { display: none; }
+  .app-footer .container { gap: 4px 16px; flex-wrap: nowrap; }
+  .app-footer { font-size: 12.5px; }
+}
+/* Medium-height desktops: keep About and Services on one screen */
+.screen--about .timeline li { padding-bottom: clamp(8px, 1.4vh, 18px); }
+@media (min-width: 961px) and (max-height: 920px) { .founder-card__creds small { display: none; } }
+@media (min-width: 961px) and (max-height: 820px) {
+  .screen--about .timeline p, .screen--about .value p { display: none; }
+  .svc-panel .svc__examples, .svc-head .lead { display: none; }
+}
+@media (min-width: 961px) and (max-height: 920px) { .screen__inner { padding-block: clamp(10px, 2.2vh, 26px); } }
+@media (max-width: 400px) { .app-footer a[href^="tel:"] { display: none; } }

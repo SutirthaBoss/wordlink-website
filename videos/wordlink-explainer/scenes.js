@@ -113,7 +113,7 @@ export default {
         ],
       },
       {
-        name: 'Interpreting', ar: 'ترجمة فورية', icon: 'mic', at: '#interpreting',
+        name: 'Interpreting', ar: 'ترجمة شفوية', icon: 'mic', at: '#interpreting',
         items: [
           { text: 'Face to face', at: 'face#1' },
           { text: 'Phone', at: 'phone' },
@@ -143,7 +143,7 @@ export default {
         ],
       },
       {
-        name: 'Intercultural Advisory', ar: 'استشارات ثقافية', icon: 'handshake', at: '#advisory',
+        name: 'Intercultural Advisory', ar: 'مشورة ثقافية', icon: 'handshake', at: '#advisory',
         items: [
           { text: 'Your team', at: 'team' },
           { text: 'Arabic-speaking communities', at: 'communities' },

@@ -70,9 +70,9 @@
       pillIE: "متخصصون في العربية والإنجليزية · أيرلندا",
       pill: "متخصصون في العربية والإنجليزية · نرحّب بعملائنا من {c}",
       dIE: "مقرّنا في أيرلندا، ونقدّم خدماتنا حضورياً في جميع أنحاء البلاد أو عبر الهاتف ومكالمات الفيديو، وتُسلَّم الترجمات بأمان عبر البريد الإلكتروني.",
-      dArab: "نخدم عملاءنا في {c}: ترجمة فورية عبر مكالمات فيديو آمنة أو عبر الهاتف، وترجمات تُسلَّم رقمياً — على يد متخصص في اللغة العربية يفهم سياقكم.",
-      dEU: "نعمل مع عملائنا في {c} وفي أنحاء أوروبا: ترجمة فورية عن بُعد عبر الفيديو أو الهاتف، وترجمات تُسلَّم بأمان عبر البريد الإلكتروني.",
-      dWorld: "أينما كنتم في {c}، نعمل معكم عن بُعد: ترجمة فورية عبر الفيديو أو الهاتف، وترجمات تُسلَّم بأمان عبر البريد الإلكتروني.",
+      dArab: "نخدم عملاءنا في {c}: ترجمة شفوية عبر مكالمات فيديو آمنة أو عبر الهاتف، وترجمات تُسلَّم رقمياً — على يد متخصص في اللغة العربية يفهم سياقكم.",
+      dEU: "نعمل مع عملائنا في {c} وفي أنحاء أوروبا: ترجمة شفوية عن بُعد عبر الفيديو أو الهاتف، وترجمات تُسلَّم بأمان عبر البريد الإلكتروني.",
+      dWorld: "أينما كنتم في {c}، نعمل معكم عن بُعد: ترجمة شفوية عبر الفيديو أو الهاتف، وترجمات تُسلَّم بأمان عبر البريد الإلكتروني.",
       barArab: "<strong>أهلاً وسهلاً بكم من {c}!</strong> نخدمكم عن بُعد عبر الفيديو والهاتف والبريد الإلكتروني.",
       barArabCta: "اطلب عرض سعر",
       barEn: "<strong>This page is in Arabic.</strong> An English version is available.",
@@ -186,6 +186,29 @@
     requestAnimationFrame(function () { requestAnimationFrame(function () { bar.classList.add("is-open"); }); });
   }
   setTimeout(welcomeBar, 600);
+
+  /* ===================== COOKIE NOTICE (site sets no cookies; explains local settings) ===================== */
+  function cookieNotice() {
+    var pg = doc.dataset.page;
+    if (store.get("wl-notice") || pg === "privacy.html" || pg === "404.html") return;
+    var ar = LANG === "ar";
+    var box = document.createElement("div");
+    box.className = "cookie-note";
+    box.setAttribute("role", "region");
+    box.setAttribute("aria-label", ar ? "إشعار ملفات تعريف الارتباط" : "Cookie notice");
+    box.innerHTML = '<svg aria-hidden="true"><use href="#i-shield"/></svg><p>' +
+      (ar ? 'لا نستخدم ملفات تعريف ارتباط للتتبّع أو الإعلانات، بل نحفظ على جهازك تفضيلات بسيطة فقط مثل اللغة. <a href="privacy.html#cookies">التفاصيل</a>'
+          : 'No tracking or advertising cookies here. We only keep simple preferences, like your language, on your device. <a href="privacy.html#cookies">Details</a>') +
+      '</p><button class="btn btn--gold btn--sm" type="button">' + (ar ? "حسناً" : "OK") + "</button>";
+    document.body.appendChild(box);
+    box.querySelector("button").addEventListener("click", function () {
+      store.set("wl-notice", "1");
+      box.classList.remove("is-open");
+      setTimeout(function () { box.remove(); }, 400);
+    });
+    requestAnimationFrame(function () { requestAnimationFrame(function () { box.classList.add("is-open"); }); });
+  }
+  setTimeout(cookieNotice, 1200);
 
   /* ===================== LIVE CLOCKS (visitor ⇄ Dublin) ===================== */
   function tzOffsetMin(tz, d) {

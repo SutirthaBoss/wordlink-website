@@ -5,7 +5,7 @@
 Key facts:
 - Languages: English and Arabic, both directions (English → Arabic, Arabic → English).
 - Area served: in person across Ireland; remote interpreting (video/phone) and digital translation delivery for clients worldwide, including the Arab world.
-- Founder: Adil Dennaoui — former Interpreter & Translator with the International Organization for Migration (IOM) Ireland; former Translator, Interpreter & Intercultural Adviser with Respond Housing Association, Ireland.
+- Founder: Adil Dennaoui — BA in Linguistics; CIOL (Chartered Institute of Linguists) certification. Former Interpreter & Translator with the International Organization for Migration (IOM) Ireland; former Translator, Interpreter & Intercultural Adviser with Respond Housing Association, Ireland; former Community Operations Analyst with Facebook Ireland.
 - Contact: phone +353 89 233 7122 (089 233 7122), email info@wordlink.ie, website https://wordlink.ie
 - Quotes are free and no-obligation: https://wordlink.ie/quote.html
 
@@ -13,7 +13,8 @@ Key facts:
 - [Home](https://wordlink.ie/): overview, explainer video, how it works, FAQ
 - [Services](https://wordlink.ie/services.html): Translation, Interpreting, Localisation, Intercultural Advisory
 - [About](https://wordlink.ie/about.html): Adil Dennaoui's background and WordLink's values
-- [Contact](https://wordlink.ie/contact.html): phone, email, contact form
+- [Contact](https://wordlink.ie/contact.html): phone, email, FAQ
+- [Privacy & Cookies](https://wordlink.ie/privacy.html): how personal data and files are handled (GDPR)
 - [Get a Quote](https://wordlink.ie/quote.html): quote request form with document upload
 
 ## Arabic version (النسخة العربية)

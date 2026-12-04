@@ -135,3 +135,16 @@ Then copy the new `out/video.mp4` over the matching file in `assets/video/`, re-
 
 ## 7. SEO results
 Lighthouse (local build) gives **SEO 100**, **Accessibility 100** and **Best Practices 100** on the English and Arabic pages. Performance is 79–97 locally; GitHub Pages adds the compression the local server lacks.
+
+## 8. Content standards (agreed with Adil)
+- **Arabic service names** (use these everywhere: pages, menus, videos, subtitles):
+  Translation **الترجمة التحريرية** · Interpreting **الترجمة الشفوية** · Localisation **التوطين** · Intercultural Advisory **المشورة الثقافية**.
+  Interpreter = مترجم شفوي, Intercultural Adviser = مستشار ثقافي. Never use الترجمة الفورية or الاستشارات بين الثقافات.
+- **Arabic is always right-to-left and right-aligned**, on every page and section, including Arabic shown on English pages. Any element with `lang="ar"` gets this automatically (rule at the end of `assets/css/app.css`), so always mark Arabic text with `lang="ar"`.
+- **Adil's background, in this order:** IOM Ireland → Respond Housing Association → Facebook Ireland (Community Operations Analyst). Education: BA in Linguistics; CIOL certification.
+
+## 9. Privacy & cookies (GDPR)
+- `privacy.html` / `ar/privacy.html`: the Privacy & Cookie Policy, linked from the footer, the phone menu and the quote form's consent box.
+- The site sets **no cookies** and has no analytics or trackers. It only keeps small settings in the browser's local storage (language, country, notice seen). Those are strictly necessary, so no consent banner with choices is required; a short notice explains this on the first visit.
+- If you ever add analytics (Google Analytics, Meta Pixel…) or embed YouTube, you **must** add a real consent banner first and update the policy.
+- Things Adil should confirm in the policy: the retention periods (12 months for unused quotes, 6 years for invoices) and that files are kept in password-protected accounts.

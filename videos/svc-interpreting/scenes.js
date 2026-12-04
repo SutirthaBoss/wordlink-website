@@ -98,7 +98,7 @@ function cta(s, { name, ar }) {
   arabic(s, ar, { x: s.cx + u * 3, y: top + h * 0.93, size: u * 4.4, align: 'left', at: 'wordlink.ie' });
 }
 
-const NAME = 'Interpreting', AR_NAME = 'الترجمة الفورية';
+const NAME = 'Interpreting', AR_NAME = 'الترجمة الشفوية';
 
 export default {
   hook(s) {

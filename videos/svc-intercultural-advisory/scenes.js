@@ -98,7 +98,7 @@ function cta(s, { name, ar }) {
   arabic(s, ar, { x: s.cx + u * 3, y: top + h * 0.93, size: u * 4.4, align: 'left', at: 'wordlink.ie' });
 }
 
-const NAME = 'Intercultural Advisory', AR_NAME = 'الاستشارات بين الثقافات';
+const NAME = 'Intercultural Advisory', AR_NAME = 'المشورة الثقافية';
 
 export default {
   hook(s) {
